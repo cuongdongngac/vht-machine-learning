@@ -1,0 +1,332 @@
+[
+  {
+    "id": "home",
+    "short": "Home",
+    "label": "Trang chủ",
+    "title": "Lộ trình toàn sách",
+    "navTitle": "Lộ trình",
+    "prefix": "/",
+    "link": "/",
+    "ready": true
+  },
+  {
+    "id": "ch00",
+    "short": "Mở đầu",
+    "label": "Lời tác giả",
+    "title": "Lời tác giả",
+    "navTitle": "Lời tác giả",
+    "prefix": "/ch00/",
+    "link": "/ch00/loi-tac-gia",
+    "ready": true
+  },
+  {
+    "id": "ch01",
+    "short": "Ch 1",
+    "label": "Chương 1",
+    "title": "Ôn tập Đại số tuyến tính",
+    "navTitle": "Đại số tuyến tính",
+    "prefix": "/ch01/",
+    "link": "/ch01/on-tap-dai-so-tuyen-tinh",
+    "ready": true
+  },
+  {
+    "id": "ch02",
+    "short": "Ch 2",
+    "label": "Chương 2",
+    "title": "Giải tích ma trận",
+    "navTitle": "Giải tích ma trận",
+    "prefix": "/ch02/",
+    "link": "/ch02/giai-tich-ma-tran",
+    "ready": true
+  },
+  {
+    "id": "ch03",
+    "short": "Ch 3",
+    "label": "Chương 3",
+    "title": "Ôn tập Xác suất",
+    "navTitle": "Xác suất",
+    "prefix": "/ch03/",
+    "link": "/ch03/on-tap-xac-suat",
+    "ready": true
+  },
+  {
+    "id": "ch04",
+    "short": "Ch 4",
+    "label": "Chương 4",
+    "title": "Maximum Likelihood và Maximum A Posteriori",
+    "navTitle": "ML và MAP",
+    "prefix": "/ch04/",
+    "link": "/ch04/maximum-likelihood-map",
+    "ready": true
+  },
+  {
+    "id": "ch05",
+    "short": "Ch 5",
+    "label": "Chương 5",
+    "title": "Các khái niệm cơ bản",
+    "navTitle": "Khái niệm cơ bản",
+    "prefix": "/ch05/",
+    "link": "/ch05/cac-khai-niem-co-ban",
+    "ready": true
+  },
+  {
+    "id": "ch06",
+    "short": "Ch 6",
+    "label": "Chương 6",
+    "title": "Giới thiệu về feature engineering",
+    "navTitle": "Feature engineering",
+    "prefix": "/ch06/",
+    "link": "/ch06/gioi-thieu-feature-engineering",
+    "ready": true
+  },
+  {
+    "id": "ch07",
+    "short": "Ch 7",
+    "label": "Chương 7",
+    "title": "Linear regression",
+    "navTitle": "Linear regression",
+    "prefix": "/ch07/",
+    "link": "/ch07/linear-regression",
+    "ready": true
+  },
+  {
+    "id": "ch08",
+    "short": "Ch 8",
+    "label": "Chương 8",
+    "title": "Overfitting",
+    "navTitle": "Overfitting",
+    "prefix": "/ch08/",
+    "link": "/ch08/overfitting",
+    "ready": true
+  },
+  {
+    "id": "ch09",
+    "short": "Ch 9",
+    "label": "Chương 9",
+    "title": "K-nearest neighbors",
+    "navTitle": "KNN",
+    "prefix": "/ch09/",
+    "link": "/ch09/k-nearest-neighbors",
+    "ready": true
+  },
+  {
+    "id": "ch10",
+    "short": "Ch 10",
+    "label": "Chương 10",
+    "title": "K-means clustering",
+    "navTitle": "K-means",
+    "prefix": "/ch10/",
+    "link": "/ch10/k-means-clustering",
+    "ready": true
+  },
+  {
+    "id": "ch11",
+    "short": "Ch 11",
+    "label": "Chương 11",
+    "title": "Naive Bayes classifier",
+    "navTitle": "Naive Bayes",
+    "prefix": "/ch11/",
+    "link": "/ch11/naive-bayes-classifier",
+    "ready": true
+  },
+  {
+    "id": "ch12",
+    "short": "Ch 12",
+    "label": "Chương 12",
+    "title": "Gradient descent",
+    "navTitle": "Gradient descent",
+    "prefix": "/ch12/",
+    "link": "/ch12/gradient-descent",
+    "ready": true
+  },
+  {
+    "id": "ch13",
+    "short": "Ch 13",
+    "label": "Chương 13",
+    "title": "Perceptron learning algorithm",
+    "navTitle": "Perceptron",
+    "prefix": "/ch13/",
+    "link": "/ch13/perceptron",
+    "ready": true
+  },
+  {
+    "id": "ch14",
+    "short": "Ch 14",
+    "label": "Chương 14",
+    "title": "Logistic regression",
+    "navTitle": "Logistic regression",
+    "prefix": "/ch14/",
+    "link": "/ch14/logistic-regression",
+    "ready": true
+  },
+  {
+    "id": "ch15",
+    "short": "Ch 15",
+    "label": "Chương 15",
+    "title": "Softmax regression",
+    "navTitle": "Softmax regression",
+    "prefix": "/ch15/",
+    "link": "/ch15/softmax-regression",
+    "ready": true
+  },
+  {
+    "id": "ch16",
+    "short": "Ch 16",
+    "label": "Chương 16",
+    "title": "MLP và backpropagation",
+    "navTitle": "MLP & backprop",
+    "prefix": "/ch16/",
+    "link": "/ch16/multilayer-neural-network-backpropagation",
+    "ready": true
+  },
+  {
+    "id": "ch17",
+    "short": "Ch 17",
+    "label": "Chương 17",
+    "title": "Content-based recommendation",
+    "navTitle": "Content-based RS",
+    "prefix": "/ch17/",
+    "link": "/ch17/content-based-recommendation",
+    "ready": true
+  },
+  {
+    "id": "ch18",
+    "short": "Ch 18",
+    "label": "Chương 18",
+    "title": "Neighborhood-based CF",
+    "navTitle": "Neighborhood CF",
+    "prefix": "/ch18/",
+    "link": "/ch18/neighborhood-based-collaborative-filtering",
+    "ready": true
+  },
+  {
+    "id": "ch19",
+    "short": "Ch 19",
+    "label": "Chương 19",
+    "title": "Matrix factorization CF",
+    "navTitle": "Matrix factorization",
+    "prefix": "/ch19/",
+    "link": "/ch19/matrix-factorization-collaborative-filtering",
+    "ready": true
+  },
+  {
+    "id": "ch20",
+    "short": "Ch 20",
+    "label": "Chương 20",
+    "title": "Singular value decomposition",
+    "navTitle": "SVD",
+    "prefix": "/ch20/",
+    "link": "/ch20/singular-value-decomposition",
+    "ready": true
+  },
+  {
+    "id": "ch21",
+    "short": "Ch 21",
+    "label": "Chương 21",
+    "title": "Principal component analysis",
+    "navTitle": "PCA",
+    "prefix": "/ch21/",
+    "link": "/ch21/principal-component-analysis",
+    "ready": true
+  },
+  {
+    "id": "ch22",
+    "short": "Ch 22",
+    "label": "Chương 22",
+    "title": "Linear discriminant analysis",
+    "navTitle": "LDA",
+    "prefix": "/ch22/",
+    "link": "/ch22/linear-discriminant-analysis",
+    "ready": true
+  },
+  {
+    "id": "ch23",
+    "short": "Ch 23",
+    "label": "Chương 23",
+    "title": "Tập lồi và hàm lồi",
+    "navTitle": "Tập lồi, hàm lồi",
+    "prefix": "/ch23/",
+    "link": "/ch23/tap-loi-va-ham-loi",
+    "ready": true
+  },
+  {
+    "id": "ch24",
+    "short": "Ch 24",
+    "label": "Chương 24",
+    "title": "Bài toán tối ưu lồi",
+    "navTitle": "Tối ưu lồi",
+    "prefix": "/ch24/",
+    "link": "/ch24/bai-toan-toi-uu-loi",
+    "ready": true
+  },
+  {
+    "id": "ch25",
+    "short": "Ch 25",
+    "label": "Chương 25",
+    "title": "Duality",
+    "navTitle": "Duality",
+    "prefix": "/ch25/",
+    "link": "/ch25/duality",
+    "ready": true
+  },
+  {
+    "id": "ch26",
+    "short": "Ch 26",
+    "label": "Chương 26",
+    "title": "Support vector machine",
+    "navTitle": "SVM",
+    "prefix": "/ch26/",
+    "link": "/ch26/support-vector-machine",
+    "ready": true
+  },
+  {
+    "id": "ch27",
+    "short": "Ch 27",
+    "label": "Chương 27",
+    "title": "Soft-margin SVM",
+    "navTitle": "Soft-margin SVM",
+    "prefix": "/ch27/",
+    "link": "/ch27/soft-margin-svm",
+    "ready": true
+  },
+  {
+    "id": "ch28",
+    "short": "Ch 28",
+    "label": "Chương 28",
+    "title": "Kernel SVM",
+    "navTitle": "Kernel SVM",
+    "prefix": "/ch28/",
+    "link": "/ch28/kernel-svm",
+    "ready": true
+  },
+  {
+    "id": "ch29",
+    "short": "Ch 29",
+    "label": "Chương 29",
+    "title": "Multi-class SVM",
+    "navTitle": "Multi-class SVM",
+    "prefix": "/ch29/",
+    "link": "/ch29/multi-class-svm",
+    "ready": true
+  },
+  {
+    "id": "ch30",
+    "short": "Ch 30",
+    "label": "Chương 30",
+    "title": "Phương pháp nhân tử Lagrange",
+    "navTitle": "Nhân tử Lagrange",
+    "prefix": "/ch30/phuong-phap-nhan-tu-lagrange",
+    "link": "/ch30/phuong-phap-nhan-tu-lagrange",
+    "ready": true
+  },
+  {
+    "id": "refs",
+    "short": "TLTK",
+    "label": "Tài liệu tham khảo",
+    "title": "Tài liệu tham khảo",
+    "navTitle": "Tham khảo",
+    "prefix": "/ch30/tai-lieu-tham-khao",
+    "link": "/ch30/tai-lieu-tham-khao",
+    "ready": true
+  }
+]

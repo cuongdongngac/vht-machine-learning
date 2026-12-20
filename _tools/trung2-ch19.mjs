@@ -1,0 +1,10 @@
+import { createCanvas, loadImage } from '@napi-rs/canvas';
+import { readFileSync, writeFileSync } from 'node:fs';
+const img = await loadImage(readFileSync('_work/pages-ch19/p255.png'));
+const c = createCanvas(Math.round(300 * 2.5), Math.round(40 * 2.5));
+const x = c.getContext('2d');
+x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height);
+x.imageSmoothingEnabled = false;
+x.drawImage(img, 180, 485, 300, 40, 0, 0, c.width, c.height);
+writeFileSync('_work/e-trung2.png', await c.encode('png'));
+console.log('ok');

@@ -1,0 +1,11 @@
+{
+  "name": "ml-co-ban-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix site run dev",
+    "build": "npm --prefix site run build",
+    "preview": "npm --prefix site run preview",
+    "sync-figs": "npm --prefix site run sync-figs",
+    "check": "npm --prefix site run check"
+  }
+}

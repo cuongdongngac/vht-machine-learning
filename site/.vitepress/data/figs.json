@@ -1,0 +1,2912 @@
+{
+  "generatedAt": "2026-12-20T06:07:03.782Z",
+  "count": 138,
+  "byCode": {
+    "0.1": {
+      "id": "fig-0-1",
+      "code": "0.1",
+      "chapter": "ch00",
+      "pageUrl": "/ch00/loi-tac-gia",
+      "src": "/figures/ch00/fig-0-1.jpg",
+      "caption": "Hình 0.1 Mối quan hệ giữa artificial intelligence, machine learning, và deep learning (Nguồn What's the Difference Between Artificial Intelligence, Machine Learning, and Deep Learning? – https://goo.gl/NNwGCi)."
+    },
+    "1.1": {
+      "id": "fig-1-1",
+      "code": "1.1",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/on-tap-dai-so-tuyen-tinh",
+      "src": "/figures/ch01/fig-1-1.jpg",
+      "caption": "Hình 1.1 Chuyển đổi tọa độ trong các hệ cơ sở khác nhau. Trong hệ toạ độ Oe₁e₂, x có toạ độ là (x₁, x₂). Trong hệ toạ độ Ou₁u₂, x có toạ độ là (y₁, y₂)."
+    },
+    "1.2": {
+      "id": "fig-1-2",
+      "code": "1.2",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/on-tap-dai-so-tuyen-tinh",
+      "src": "/figures/ch01/fig-1-2.jpg",
+      "caption": "Hình 1.2 Minh họa ℓ₁ norm và ℓ₂ norm trong không gian hai chiều. ℓ₂ norm chính là khoảng cách giữa hai điểm trong mặt phẳng. Trong khi đó ℓ₁ norm là quãng đường ngắn nhất giữa hai điểm nếu chỉ được đi theo các đường song song với các trục tọa độ."
+    },
+    "2.1": {
+      "id": "fig-2-1",
+      "code": "2.1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/giai-tich-ma-tran",
+      "src": "/figures/ch02/fig-2-1.jpg",
+      "caption": "Hình 2.1 Giải thích cách xấp xỉ đạo hàm bằng hình học."
+    },
+    "3.1": {
+      "id": "fig-3-1",
+      "code": "3.1",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-1.jpg",
+      "caption": "Hình 3.1: Xác suất đồng thời (phần trung tâm có nền màu lục nhạt), Xác suất biên (phía trên và bên trái) và Xác suất có điều kiện (phía dưới và bên phải)."
+    },
+    "3.2": {
+      "id": "fig-3-2",
+      "code": "3.2",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-2.jpg",
+      "caption": "Hình 3.2: Ví dụ về kỳ vọng và phương sai. (a) Trong không gian một chiều. (b) Trong không gian hai chiều mà hai chiều không tương quan. Trong trường hợp này, ma trận hiệp phương sai là ma trận đường chéo với hai phần tử trên đường chéo là σ₁, σ₂, đây cũng chính là hai trị riêng của ma trận hiệp phương sai và là phương sai của mỗi chiều dữ liệu. (c) Dữ liệu trong không gian hai chiều có tương quan. Theo mỗi chiều, ta có thể tính được kỳ vọng và phương sai. Phương sai càng lớn thì dữ liệu trong chiều đó càng phân tán. Trong ví dụ này, dữ liệu theo chiều thứ hai phân tán nhiều hơn so với chiều thứ nhất."
+    },
+    "3.2A": {
+      "id": "fig-3-2",
+      "code": "3.2A",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-2.jpg",
+      "caption": "Hình 3.2: Ví dụ về kỳ vọng và phương sai. (a) Trong không gian một chiều. (b) Trong không gian hai chiều mà hai chiều không tương quan. Trong trường hợp này, ma trận hiệp phương sai là ma trận đường chéo với hai phần tử trên đường chéo là σ₁, σ₂, đây cũng chính là hai trị riêng của ma trận hiệp phương sai và là phương sai của mỗi chiều dữ liệu. (c) Dữ liệu trong không gian hai chiều có tương quan. Theo mỗi chiều, ta có thể tính được kỳ vọng và phương sai. Phương sai càng lớn thì dữ liệu trong chiều đó càng phân tán. Trong ví dụ này, dữ liệu theo chiều thứ hai phân tán nhiều hơn so với chiều thứ nhất."
+    },
+    "3.2B": {
+      "id": "fig-3-2",
+      "code": "3.2B",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-2.jpg",
+      "caption": "Hình 3.2: Ví dụ về kỳ vọng và phương sai. (a) Trong không gian một chiều. (b) Trong không gian hai chiều mà hai chiều không tương quan. Trong trường hợp này, ma trận hiệp phương sai là ma trận đường chéo với hai phần tử trên đường chéo là σ₁, σ₂, đây cũng chính là hai trị riêng của ma trận hiệp phương sai và là phương sai của mỗi chiều dữ liệu. (c) Dữ liệu trong không gian hai chiều có tương quan. Theo mỗi chiều, ta có thể tính được kỳ vọng và phương sai. Phương sai càng lớn thì dữ liệu trong chiều đó càng phân tán. Trong ví dụ này, dữ liệu theo chiều thứ hai phân tán nhiều hơn so với chiều thứ nhất."
+    },
+    "3.2C": {
+      "id": "fig-3-2",
+      "code": "3.2C",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-2.jpg",
+      "caption": "Hình 3.2: Ví dụ về kỳ vọng và phương sai. (a) Trong không gian một chiều. (b) Trong không gian hai chiều mà hai chiều không tương quan. Trong trường hợp này, ma trận hiệp phương sai là ma trận đường chéo với hai phần tử trên đường chéo là σ₁, σ₂, đây cũng chính là hai trị riêng của ma trận hiệp phương sai và là phương sai của mỗi chiều dữ liệu. (c) Dữ liệu trong không gian hai chiều có tương quan. Theo mỗi chiều, ta có thể tính được kỳ vọng và phương sai. Phương sai càng lớn thì dữ liệu trong chiều đó càng phân tán. Trong ví dụ này, dữ liệu theo chiều thứ hai phân tán nhiều hơn so với chiều thứ nhất."
+    },
+    "3.3": {
+      "id": "fig-3-3",
+      "code": "3.3",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-3.jpg",
+      "caption": "Hình 3.3: Ví dụ về hàm mật độ xác suất của (a) phân phối chuẩn một chiều, và (b) phân phối chuẩn hai chiều."
+    },
+    "3.3A": {
+      "id": "fig-3-3",
+      "code": "3.3A",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-3.jpg",
+      "caption": "Hình 3.3: Ví dụ về hàm mật độ xác suất của (a) phân phối chuẩn một chiều, và (b) phân phối chuẩn hai chiều."
+    },
+    "3.3B": {
+      "id": "fig-3-3",
+      "code": "3.3B",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-3.jpg",
+      "caption": "Hình 3.3: Ví dụ về hàm mật độ xác suất của (a) phân phối chuẩn một chiều, và (b) phân phối chuẩn hai chiều."
+    },
+    "3.4": {
+      "id": "fig-3-4",
+      "code": "3.4",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-4.jpg",
+      "caption": "Hình 3.4: Ví dụ về hàm mật độ xác suất của phân phối Beta. (a) α = β, đồ thị hàm số là đối xứng. (b) α &lt; β, đồ thị hàm số lệch sang trái, chứng tỏ xác suất λ nhỏ là lớn. (c) α &gt; β, đồ thị hàm số lệch sang phải, chứng tỏ xác suất λ lớn là lớn."
+    },
+    "3.4A": {
+      "id": "fig-3-4",
+      "code": "3.4A",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-4.jpg",
+      "caption": "Hình 3.4: Ví dụ về hàm mật độ xác suất của phân phối Beta. (a) α = β, đồ thị hàm số là đối xứng. (b) α &lt; β, đồ thị hàm số lệch sang trái, chứng tỏ xác suất λ nhỏ là lớn. (c) α &gt; β, đồ thị hàm số lệch sang phải, chứng tỏ xác suất λ lớn là lớn."
+    },
+    "3.4B": {
+      "id": "fig-3-4",
+      "code": "3.4B",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-4.jpg",
+      "caption": "Hình 3.4: Ví dụ về hàm mật độ xác suất của phân phối Beta. (a) α = β, đồ thị hàm số là đối xứng. (b) α &lt; β, đồ thị hàm số lệch sang trái, chứng tỏ xác suất λ nhỏ là lớn. (c) α &gt; β, đồ thị hàm số lệch sang phải, chứng tỏ xác suất λ lớn là lớn."
+    },
+    "3.4C": {
+      "id": "fig-3-4",
+      "code": "3.4C",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "src": "/figures/ch03/fig-3-4.jpg",
+      "caption": "Hình 3.4: Ví dụ về hàm mật độ xác suất của phân phối Beta. (a) α = β, đồ thị hàm số là đối xứng. (b) α &lt; β, đồ thị hàm số lệch sang trái, chứng tỏ xác suất λ nhỏ là lớn. (c) α &gt; β, đồ thị hàm số lệch sang phải, chứng tỏ xác suất λ lớn là lớn."
+    },
+    "4.1": {
+      "id": "fig-4-1",
+      "code": "4.1",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/maximum-likelihood-map",
+      "src": "/figures/ch04/fig-4-1.jpg",
+      "caption": "Hình 4.1: Đồ thị hàm mật độ xác suất của phân phối Beta khi α = β và nhận các giá trị khác nhau. Khi cả hai giá trị này lớn, xác suất để λ gần 0.5 sẽ cao hơn."
+    },
+    "6.1": {
+      "id": "fig-6-1",
+      "code": "6.1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "src": "/figures/ch06/fig-6-1.jpg",
+      "caption": "Hình 6.1: Mô hình thường gặp trong các bài toán machine learning."
+    },
+    "6.2": {
+      "id": "fig-6-2",
+      "code": "6.2",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "src": "/figures/ch06/fig-6-2.jpg",
+      "caption": "Hình 6.2: Bag of words cho ảnh chứa mặt người (Nguồn: Bag of visual words model: recognizing object categories (https://goo.gl/EN2oSM))."
+    },
+    "6.3": {
+      "id": "fig-6-3",
+      "code": "6.3",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "src": "/figures/ch06/fig-6-3.jpg",
+      "caption": "Hình 6.3: Bag of Words cho ảnh xe hơi (Nguồn: B. Leibe)."
+    },
+    "6.4": {
+      "id": "fig-6-4",
+      "code": "6.4",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "src": "/figures/ch06/fig-6-4.jpg",
+      "caption": "Hình 6.4: Mô hình chung cho các bài toán classification sử dụng Deep Learning. Layer cuối cùng thường là một Fully Connected Layer và thường là một Softmax Regression."
+    },
+    "7.1": {
+      "id": "fig-7-1",
+      "code": "7.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/linear-regression",
+      "src": "/figures/ch07/fig-7-1.jpg",
+      "caption": "Hình 7.1 Phân bố của các điểm dữ liệu (màu đỏ) và đường thẳng xấp xỉ tìm được bởi linear regression."
+    },
+    "7.2": {
+      "id": "fig-7-2",
+      "code": "7.2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/linear-regression",
+      "src": "/figures/ch07/fig-7-2.jpg",
+      "caption": "Hình 7.2 (a) Polynomial regression bậc ba. (b) Linear regression nhạy cảm với nhiễu nhỏ."
+    },
+    "7.2A": {
+      "id": "fig-7-2",
+      "code": "7.2A",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/linear-regression",
+      "src": "/figures/ch07/fig-7-2.jpg",
+      "caption": "Hình 7.2 (a) Polynomial regression bậc ba. (b) Linear regression nhạy cảm với nhiễu nhỏ."
+    },
+    "7.2B": {
+      "id": "fig-7-2",
+      "code": "7.2B",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/linear-regression",
+      "src": "/figures/ch07/fig-7-2.jpg",
+      "caption": "Hình 7.2 (a) Polynomial regression bậc ba. (b) Linear regression nhạy cảm với nhiễu nhỏ."
+    },
+    "8.1": {
+      "id": "fig-8-1",
+      "code": "8.1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-1.jpg",
+      "caption": "Hình 8.1: Underfitting và overfitting với polynomial regression."
+    },
+    "8.1A": {
+      "id": "fig-8-1",
+      "code": "8.1A",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-1.jpg",
+      "caption": "Hình 8.1: Underfitting và overfitting với polynomial regression."
+    },
+    "8.1B": {
+      "id": "fig-8-1",
+      "code": "8.1B",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-1.jpg",
+      "caption": "Hình 8.1: Underfitting và overfitting với polynomial regression."
+    },
+    "8.1C": {
+      "id": "fig-8-1",
+      "code": "8.1C",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-1.jpg",
+      "caption": "Hình 8.1: Underfitting và overfitting với polynomial regression."
+    },
+    "8.1D": {
+      "id": "fig-8-1",
+      "code": "8.1D",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-1.jpg",
+      "caption": "Hình 8.1: Underfitting và overfitting với polynomial regression."
+    },
+    "8.2": {
+      "id": "fig-8-2",
+      "code": "8.2",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-2.jpg",
+      "caption": "Hình 8.2: Lựa chọn mô hình dựa trên validation error."
+    },
+    "8.3": {
+      "id": "fig-8-3",
+      "code": "8.3",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "src": "/figures/ch08/fig-8-3.jpg",
+      "caption": "Hình 8.3: Early stopping. Đường màu xanh là training error, màu đỏ là validation error. Trục x thể hiện số lượng vòng lặp, trục y là giá trị error. Thuật toán huấn luyện dừng lại tại vòng lặp mà validation error đạt giá trị nhỏ nhất (Nguồn: Overfitting – Wikipedia)."
+    },
+    "9.1": {
+      "id": "fig-9-1",
+      "code": "9.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/k-nearest-neighbors",
+      "src": "/figures/ch09/fig-9-1.jpg",
+      "caption": "Hình 9.1: Ví dụ về 1NN. Các hình tròn là các điểm dữ liệu huấn luyện. Các hình khác màu thể hiện các lớp khác nhau. Các vùng nền thể hiện các điểm được phân loại vào lớp có màu tương ứng khi sử dụng 1NN (Nguồn: K-nearest neighbors algorithm – Wikipedia)."
+    },
+    "9.2": {
+      "id": "fig-9-2",
+      "code": "9.2",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/k-nearest-neighbors",
+      "src": "/figures/ch09/fig-9-2.jpg",
+      "caption": "Hình 9.2: Ba loại hoa lan trong bộ cơ sở dữ liệu hoa Iris."
+    },
+    "9.3": {
+      "id": "fig-9-3",
+      "code": "9.3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/k-nearest-neighbors",
+      "src": "/figures/ch09/fig-9-3.jpg",
+      "caption": "Hình 9.3: KNN cho bài toán Regression (Nguồn: Nearest neighbors regression–scikit-learn–https://goo.gl/9VyBF3)."
+    },
+    "10.1": {
+      "id": "fig-10-1",
+      "code": "10.1",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-1.jpg",
+      "caption": "Hình 10.1: Ví dụ với ba cụm dữ liệu trong không gian hai chiều."
+    },
+    "10.2": {
+      "id": "fig-10-2",
+      "code": "10.2",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-2.jpg",
+      "caption": "Hình 10.2: Thuật toán K-means clustering qua các vòng lặp."
+    },
+    "10.3": {
+      "id": "fig-10-3",
+      "code": "10.3",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-3.jpg",
+      "caption": "Hình 10.3: 200 mẫu ngẫu nhiên trong bộ cơ sở dữ liệu MNIST."
+    },
+    "10.4": {
+      "id": "fig-10-4",
+      "code": "10.4",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-4.jpg",
+      "caption": "Hình 10.4: Ví dụ về chữ số 7 và giá trị các pixel của nó."
+    },
+    "10.5": {
+      "id": "fig-10-5",
+      "code": "10.5",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-5.jpg",
+      "caption": "Hình 10.5: Hiển thị các centroid (cột đầu) và 20 điểm ngẫu nhiên được phân vào từng cluster. Các chữ số trên mỗi hàng thuộc vào cùng một cluster."
+    },
+    "10.6": {
+      "id": "fig-10-6",
+      "code": "10.6",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-6.jpg",
+      "caption": "Hình 10.6: Hiển thị các centroid (cột đầu) và 20 điểm gần centroid nhất được phân vào từng cluster. Các chữ số trên mỗi hàng thuộc vào cùng một cluster."
+    },
+    "10.7": {
+      "id": "fig-10-7",
+      "code": "10.7",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-7.jpg",
+      "caption": "Hình 10.7: Ảnh: Trọng Vũ (https://goo.gl/9D8aXW)."
+    },
+    "10.8": {
+      "id": "fig-10-8",
+      "code": "10.8",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-8.jpg",
+      "caption": "Hình 10.8: Kết quả nhận được sau khi thực hiện K-means clustering cho các điểm dữ liệu. Có ba cluster tương ứng với ba màu đỏ, hồng, đen."
+    },
+    "10.9": {
+      "id": "fig-10-9",
+      "code": "10.9",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-9.jpg",
+      "caption": "Hình 10.9: Chất lượng nén ảnh với số lượng cluster khác nhau."
+    },
+    "10.10": {
+      "id": "fig-10-10",
+      "code": "10.10",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-10.jpg",
+      "caption": "Hình 10.10: Các giá trị khởi tạo ban đầu khác nhau dẫn đến các nghiệm khác nhau."
+    },
+    "10.11": {
+      "id": "fig-10-11",
+      "code": "10.11",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-11.jpg",
+      "caption": "Hình 10.11: K-means clustering hoạt động không thực sự tốt trong trường hợp các cluster có số lượng phần tử chênh lệch hoặc các cluster không có dạng hình tròn (cầu)."
+    },
+    "10.12": {
+      "id": "fig-10-12",
+      "code": "10.12",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "src": "/figures/ch10/fig-10-12.jpg",
+      "caption": "Hình 10.12: Một ví dụ về việc K-means clustering phân nhóm sai."
+    },
+    "11.1": {
+      "id": "fig-11-1",
+      "code": "11.1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/naive-bayes-classifier",
+      "src": "/figures/ch11/fig-11-1.jpg",
+      "caption": "Hình 11.1: Minh họa NBC với Multinomial naive Bayes cho bài toán Bắc hay Nam."
+    },
+    "12.1": {
+      "id": "fig-12-1",
+      "code": "12.1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-1.jpg",
+      "caption": "Hình 12.1: Khảo sát sự biến thiên của một đa thức bậc hai."
+    },
+    "12.2": {
+      "id": "fig-12-2",
+      "code": "12.2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-2.jpg",
+      "caption": "Hình 12.2: Nghiệm tìm được qua các vòng lặp với x₀ = -5, η = 0.1"
+    },
+    "12.3": {
+      "id": "fig-12-3",
+      "code": "12.3",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-3.jpg",
+      "caption": "Hình 12.3: Nghiệm tìm được qua các vòng lặp với x₀ = 5, η = 0.1"
+    },
+    "12.4": {
+      "id": "fig-12-4",
+      "code": "12.4",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-4.jpg",
+      "caption": "Hình 12.4: Nghiệm tìm được qua các vòng lặp với điểm xuất phát x₀ = -5, learning rate η = 0.01."
+    },
+    "12.5": {
+      "id": "fig-12-5",
+      "code": "12.5",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-5.jpg",
+      "caption": "Hình 12.5: Nghiệm tìm được qua các vòng lặp với x₀ = -5, η = 0.5"
+    },
+    "12.6": {
+      "id": "fig-12-6",
+      "code": "12.6",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-6.jpg",
+      "caption": "Hình 12.6: Nghiệm của bài toán linear regression (đường thẳng màu vàng) tìm được bằng thư viện scikit-learn."
+    },
+    "12.7": {
+      "id": "fig-12-7",
+      "code": "12.7",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-7.jpg",
+      "caption": "Hình 12.7: Đường đi nghiệm của linear regression với các learning rate khác nhau."
+    },
+    "12.8": {
+      "id": "fig-12-8",
+      "code": "12.8",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-8.jpg",
+      "caption": "Hình 12.8: So sánh GD với các hiện tượng vật lý."
+    },
+    "12.9": {
+      "id": "fig-12-9",
+      "code": "12.9",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-9.jpg",
+      "caption": "Hình 12.9: GD thông thường."
+    },
+    "12.10": {
+      "id": "fig-12-10",
+      "code": "12.10",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-10.jpg",
+      "caption": "Hình 12.10: GD với momentum."
+    },
+    "12.11": {
+      "id": "fig-12-11",
+      "code": "12.11",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-11.jpg",
+      "caption": "Hình 12.11: Ý tưởng của Nesterov accelerated gradient."
+    },
+    "12.12": {
+      "id": "fig-12-12",
+      "code": "12.12",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-12.jpg",
+      "caption": "Hình 12.12: Đường đi của nghiệm cho bài toán linear regression với hai phương pháp gradient descent khác nhau. NAG cho nghiệm mượt hơn và nhanh hơn."
+    },
+    "12.13": {
+      "id": "fig-12-13",
+      "code": "12.13",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "src": "/figures/ch12/fig-12-13.jpg",
+      "caption": "Hình 12.13: Ví dụ về giá trị hàm mất mát sau mỗi iteration khi sử dụng mini-batch gradient descent. Hàm mất mát nhảy lên nhảy xuống (fluctuate) sau mỗi lần cập nhật nhưng nhìn chung giảm dần và có xu hướng hội tụ."
+    },
+    "13.1": {
+      "id": "fig-13-1",
+      "code": "13.1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "src": "/figures/ch13/fig-13-1.jpg",
+      "caption": "Hình 13.1: Bài toán phân lớp nhị phân trong không gian hai chiều. (a) Cho hai lớp dữ liệu vuông xanh và tròn đỏ, hãy xác định điểm dữ liệu tam giác xám thuộc lớp nào. (b) Ví dụ về một ranh giới phẳng của hai lớp, điểm tam giác được phân vào lớp đỏ với đường ranh giới này."
+    },
+    "13.2": {
+      "id": "fig-13-2",
+      "code": "13.2",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "src": "/figures/ch13/fig-13-2.jpg",
+      "caption": "Hình 13.2: Ví dụ về các đường thẳng trong không gian hai chiều: (a) một nghiệm của bài toán PLA, (b) không phải nghiệm."
+    },
+    "13.3": {
+      "id": "fig-13-3",
+      "code": "13.3",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "src": "/figures/ch13/fig-13-3.jpg",
+      "caption": "Hình 13.3: Minh họa thuật toán perceptron. Các điểm màu lam thuộc lớp 1, các điểm màu đỏ thuộc lớp −1. Tại mỗi vòng lặp, đường thẳng màu đen là đường ranh giới. Vector màu lục là wt. Điểm được khoanh tròn là một điểm bị phân lớp lỗi xi. Vector màu cam thể hiện vector xi. Vector màu đỏ chính là wt+1. Nếu yi = 1 (màu lam), vector màu đỏ bằng tổng hai vector kia. Nếu yi = −1, vector màu đỏ bằng hiệu hai vector kia."
+    },
+    "13.4": {
+      "id": "fig-13-4",
+      "code": "13.4",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "src": "/figures/ch13/fig-13-4.jpg",
+      "caption": "Hình 13.4: Biểu diễn perceptron và linear regression dưới dạng neural network. (a) perceptron đầy đủ, (b) perceptron thu gọn, (c) linear regression thu gọn."
+    },
+    "13.5": {
+      "id": "fig-13-5",
+      "code": "13.5",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "src": "/figures/ch13/fig-13-5.jpg",
+      "caption": "Hình 13.5: Cấu trúc của một neuron thần kinh sinh học. Nguồn: Single-Layer Neural Networks and Gradient Descent (https://goo.gl/RjBREb)."
+    },
+    "13.6": {
+      "id": "fig-13-6",
+      "code": "13.6",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "src": "/figures/ch13/fig-13-6.jpg",
+      "caption": "Hình 13.6: Với bài toán phân lớp nhị phân, PLA có thể (a) cho vô số nghiệm, hoặc (b) vô nghiệm thậm chí với chỉ một nhiễu nhỏ."
+    },
+    "14.1": {
+      "id": "fig-14-1",
+      "code": "14.1",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-1.jpg",
+      "caption": "Hình 14.1: Ví dụ về kết quả thi dựa trên số giờ ôn tập. Trục hoành thể hiện thời gian ôn tập của mỗi sinh viên, trục tung gồm hai giá trị 0/fail (các điểm màu đỏ) và 1/pass (các điểm màu xanh)."
+    },
+    "14.2": {
+      "id": "fig-14-2",
+      "code": "14.2",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-2.jpg",
+      "caption": "Hình 14.2: Một vài ví dụ về các hàm kích hoạt khác nhau."
+    },
+    "14.3": {
+      "id": "fig-14-3",
+      "code": "14.3",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-3.jpg",
+      "caption": "Hình 14.3: Nghiệm của logistic regression cho bài toán dự đoán kết quả thi dựa trên thời gian học. (a) Đường màu lục thể hiện xác suất thi đỗ dựa trên thời gian học. Điểm tam giác vàng thể hiện ngưỡng ra quyết định đỗ/trượt. Điểm này có thể thay đổi tuỳ vào bài toán. (b) Giá trị của hàm mất mát qua các vòng lặp. Hàm mất mát giảm rất nhanh và hội tụ rất sớm."
+    },
+    "14.4": {
+      "id": "fig-14-4",
+      "code": "14.4",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-4.jpg",
+      "caption": "Hình 14.4: Ví dụ về dữ liệu trong không gian hai chiều và hàm sigmoid trong không gian đó."
+    },
+    "14.5": {
+      "id": "fig-14-5",
+      "code": "14.5",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-5.jpg",
+      "caption": "Hình 14.5: Ví dụ về Logistic Regression với dữ liệu hai chiều. Vùng màu đỏ càng đậm thể hiện xác suất thuộc lớp dữ liệu đỏ càng cao, vùng màu xanh càng đậm thể hiện xác suất thuộc lớp dữ liệu đỏ càng thấp - tức xác suất thuộc lớp dữ liệu xanh càng cao. Vùng biên giữa hai lớp thể hiện các điểm thuộc vào mỗi lớp với xác suất thấp hơn (độ tin cậy thấp hơn)."
+    },
+    "14.6": {
+      "id": "fig-14-6",
+      "code": "14.6",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-6.jpg",
+      "caption": "Hình 14.6: Biểu diễn linear regression, PLA, và logistic regression dưới dạng neural network."
+    },
+    "14.7": {
+      "id": "fig-14-7",
+      "code": "14.7",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-7.jpg",
+      "caption": "Hình 14.7: Các chữ số bị phân lớp lỗi trong bài toán phân lớp nhị phân với hai chữ số 0 và 1."
+    },
+    "14.8": {
+      "id": "fig-14-8",
+      "code": "14.8",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-8.jpg",
+      "caption": "Hình 14.8: Một số ví dụ về phân phối của các lớp dữ liệu trong bài toán phân lớp đa lớp."
+    },
+    "14.9": {
+      "id": "fig-14-9",
+      "code": "14.9",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "src": "/figures/ch14/fig-14-9.jpg",
+      "caption": "Hình 14.9: Mô hình neural networks cho các kỹ thuật sử dụng các bộ phân lớp nhị phân cho bài toán phân lớp đa lớp."
+    },
+    "15.1": {
+      "id": "fig-15-1",
+      "code": "15.1",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "src": "/figures/ch15/fig-15-1.jpg",
+      "caption": "Hình 15.1: Phân lớp đa lớp với logistic regression và one-vs-rest."
+    },
+    "15.2": {
+      "id": "fig-15-2",
+      "code": "15.2",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "src": "/figures/ch15/fig-15-2.jpg",
+      "caption": "Hình 15.2: Mô hình softmax regression dưới dạng neural network."
+    },
+    "15.3": {
+      "id": "fig-15-3",
+      "code": "15.3",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "src": "/figures/ch15/fig-15-3.jpg",
+      "caption": "Hình 15.3: Một số ví dụ về đầu vào và đầu ra của hàm softmax."
+    },
+    "15.4": {
+      "id": "fig-15-4",
+      "code": "15.4",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "src": "/figures/ch15/fig-15-4.jpg",
+      "caption": "Hình 15.4: So sánh giữa hàm cross entropy và hàm bình phương khoảng cách. Các điểm màu lục thể hiện các giá trị nhỏ nhất của mỗi hàm."
+    },
+    "15.5": {
+      "id": "fig-15-5",
+      "code": "15.5",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "src": "/figures/ch15/fig-15-5.jpg",
+      "caption": "Hình 15.5: Ví dụ về sử dụng softmax regression cho năm lớp dữ liệu. (a) Nghiệm qua các epoches. (b) Kết quả phân lớp cuối cùng."
+    },
+    "16.1": {
+      "id": "fig-16-1",
+      "code": "16.1",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-1.jpg",
+      "caption": "Hình 16.1: Biểu diễn các hàm logic cơ bản sử dụng perceptron learning algorithm."
+    },
+    "16.2": {
+      "id": "fig-16-2",
+      "code": "16.2",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-2.jpg",
+      "caption": "Hình 16.2: Ba perceptron biểu diễn hàm XOR."
+    },
+    "16.3": {
+      "id": "fig-16-3",
+      "code": "16.3",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-3.jpg",
+      "caption": "Hình 16.3: MLP với hai hidden layers (các biases đã bị ẩn)."
+    },
+    "16.4": {
+      "id": "fig-16-4",
+      "code": "16.4",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-4.jpg",
+      "caption": "Hình 16.4: Các ký hiệu sử dụng trong multilayer neural network."
+    },
+    "16.5": {
+      "id": "fig-16-5",
+      "code": "16.5",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-5.jpg",
+      "caption": "Hình 16.5: Ví dụ về đồ thị của hàm (a)sigmoid và (b)tanh."
+    },
+    "16.6": {
+      "id": "fig-16-6",
+      "code": "16.6",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-6.jpg",
+      "caption": "Hình 16.6: Hàm ReLU và tốc độ hội tụ khi so sánh với hàm tanh."
+    },
+    "16.7": {
+      "id": "fig-16-7",
+      "code": "16.7",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-7.jpg",
+      "caption": "Hình 16.7: Mô phỏng cách tính backpropagation. Layer cuối có thể là output layer."
+    },
+    "16.8": {
+      "id": "fig-16-8",
+      "code": "16.8",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-8.jpg",
+      "caption": "Hình 16.8: Dữ liệu giả trong không gian hai chiều và ví dụ về các ranh giới tốt."
+    },
+    "16.9": {
+      "id": "fig-16-9",
+      "code": "16.9",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-9.jpg",
+      "caption": "Hình 16.9: Multilayer neural network với input layer có hai unit (bias đã được ẩn), một hidden layer với hàm kích hoạt ReLU (có thể có số lượng hidden unit tuỳ ý), và output layer là một softmax regression với ba phần tử đại diện cho ba lớp dữ liệu."
+    },
+    "16.10": {
+      "id": "fig-16-10",
+      "code": "16.10",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-10.jpg",
+      "caption": "Hình 16.10: Kết quả với số lượng units trong hidden layer là khác nhau."
+    },
+    "16.11": {
+      "id": "fig-16-11",
+      "code": "16.11",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "src": "/figures/ch16/fig-16-11.jpg",
+      "caption": "Hình 16.11: Kết quả với các giá trị alpha khác nhau."
+    },
+    "17.1": {
+      "id": "fig-17-1",
+      "code": "17.1",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/content-based-recommendation",
+      "src": "/figures/ch17/fig-17-1.jpg",
+      "caption": "Hình 17.1: Ví dụ về utility matrix với hệ thống khuyến nghị bài hát. Các bài hát (item) được người dùng (user) đánh giá theo mức độ từ 0 đến 5 sao. Các dấu '?' nền màu xám ứng với việc dữ liệu chưa tồn tại trong cơ sở dữ liệu. Recommendation system cần phải tự điền các giá trị này."
+    },
+    "17.2": {
+      "id": "fig-17-2",
+      "code": "17.2",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/content-based-recommendation",
+      "src": "/figures/ch17/fig-17-2.jpg",
+      "caption": "Hình 17.2: Giả sử feature vector cho mỗi sản phẩm được cho trong cột cuối cùng. Với mỗi người dùng, chúng ta cần tìm một mô hình θi tương ứng sao cho mô hình thu được là tốt nhất."
+    },
+    "18.1": {
+      "id": "fig-18-1",
+      "code": "18.1",
+      "chapter": "ch18",
+      "pageUrl": "/ch18/neighborhood-based-collaborative-filtering",
+      "src": "/figures/ch18/fig-18-1.jpg",
+      "caption": "Hình 18.1: Ví dụ về utility matrix dựa trên số sao một user đánh giá một item. Một cách trực quan, hành vi của u0 giống với u1 hơn là u2, u3, u4, u5, u6. Từ đó có thể dự đoán rằng u0 sẽ quan tâm tới i2 vì u1 cũng quan tâm tới item này."
+    },
+    "18.2": {
+      "id": "fig-18-2",
+      "code": "18.2",
+      "chapter": "ch18",
+      "pageUrl": "/ch18/neighborhood-based-collaborative-filtering",
+      "src": "/figures/ch18/fig-18-2.jpg",
+      "caption": "Hình 18.2: Ví dụ mô tả User-user Collaborative Filtering. a) Utility Matrix ban đầu. b) Utility Matrix đã được chuẩn hoá. c) User similarity matrix. d) Dự đoán các (normalized) ratings còn thiếu. e) Ví dụ về cách dự đoán normalized rating của u1 cho i1. f) Dự đoán các (denormalized) ratings còn thiếu."
+    },
+    "18.3": {
+      "id": "fig-18-3",
+      "code": "18.3",
+      "chapter": "ch18",
+      "pageUrl": "/ch18/neighborhood-based-collaborative-filtering",
+      "src": "/figures/ch18/fig-18-3.jpg",
+      "caption": "Hình 18.3: Ví dụ mô tả item-item CF. a) Ma trận utility ban đầu. b) Ma trận utility đã được chuẩn hoá. c) Item similarity matrix. d) Dự đoán các (normalized) rating còn thiếu."
+    },
+    "19.1": {
+      "id": "fig-19-1",
+      "code": "19.1",
+      "chapter": "ch19",
+      "pageUrl": "/ch19/matrix-factorization-collaborative-filtering",
+      "src": "/figures/ch19/fig-19-1.jpg",
+      "caption": "Hình 19.1: Matrix factorization. Ma trận utility Y ∈ ℝM×N được phân tích thành tích của hai ma trận X ∈ ℝK×M và W ∈ ℝK×N."
+    },
+    "20.1": {
+      "id": "fig-20-1",
+      "code": "20.1",
+      "chapter": "ch20",
+      "pageUrl": "/ch20/singular-value-decomposition",
+      "src": "/figures/ch20/fig-20-1.jpg",
+      "caption": "Hình 20.1: SVD cho ma trận A khi: m &lt; n (hình trên), và m &gt; n (hình dưới). Σ là một ma trận đường chéo với các phần tử trên đó giảm dần và không âm. Màu đỏ càng đậm thể hiện giá trị càng cao. Các ô màu trắng trên ma trận này thể hiện giá trị 0."
+    },
+    "20.2": {
+      "id": "fig-20-2",
+      "code": "20.2",
+      "chapter": "ch20",
+      "pageUrl": "/ch20/singular-value-decomposition",
+      "src": "/figures/ch20/fig-20-2.jpg",
+      "caption": "Hình 20.2: Biểu diễn SVD dạng thu gọn và biểu diễn ma trận dưới dạng tổng các ma trận có rank bằng 1. Các khối ma trận đặt cạnh nhau thể hiện phép nhân ma trận."
+    },
+    "20.3": {
+      "id": "fig-20-3",
+      "code": "20.3",
+      "chapter": "ch20",
+      "pageUrl": "/ch20/singular-value-decomposition",
+      "src": "/figures/ch20/fig-20-3.jpg",
+      "caption": "Hình 20.3: Ví dụ về SVD cho ảnh. (a) Bức ảnh gốc là một ảnh xám, là một ma trận cỡ 960 × 1440. (b) Giá trị của các singular values của ma trận ảnh theo logscale. Có thể thấy rằng các singular value giảm nhanh ở khoảng k = 200. (c) Biểu diễn lượng thông tin được giữ lại khi chọn các k khác nhau. Có thể nhận thấy từ khoảng k = 200, lượng thông tin giữ lại là gần bằng 1. Vậy ta có thể xấp xỉ ma trận ảnh này bằng một ma trận có rank nhỏ hơn. (d), (e), (f) Các ảnh xấp xỉ với k lần lượt là 5, 50, 100."
+    },
+    "21.1": {
+      "id": "fig-21-1",
+      "code": "21.1",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-1.jpg",
+      "caption": "Hình 21.1: Ví dụ về phương sai của dữ liệu trong không gian hai chiều. (a) Chiều thứ hai có phương sai (tỉ lệ với độ rộng của đường hình chuông) nhỏ hơn chiều thứ nhất. (b) Cả hai chiều có phương sai đáng kể. Phương sai của mỗi chiều là phương sai của thành phần tương ứng được lấy trên toàn bộ dữ liệu. Phương sai tỉ lệ thuận với độ phân tán của dữ liệu."
+    },
+    "21.2": {
+      "id": "fig-21-2",
+      "code": "21.2",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-2.jpg",
+      "caption": "Hình 21.2: Ý tưởng chính của PCA: Tìm một hệ trực chuẩn mới sao cho trong hệ này, các thành phần quan trọng nhất nằm trong K thành phần đầu tiên."
+    },
+    "21.3": {
+      "id": "fig-21-3",
+      "code": "21.3",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-3.jpg",
+      "caption": "Hình 21.3: PCA có thể được coi là phương pháp đi tìm một hệ cơ sở trực chuẩn đóng vai trò một phép xoay, sao cho trong hệ cơ sở mới này, phương sai theo một số chiều nào đó là rất nhỏ, và ta có thể bỏ qua."
+    },
+    "21.4": {
+      "id": "fig-21-4",
+      "code": "21.4",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-4.jpg",
+      "caption": "Hình 21.4: Các bước thực hiện PCA."
+    },
+    "21.5": {
+      "id": "fig-21-5",
+      "code": "21.5",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-5.jpg",
+      "caption": "Hình 21.5: Ví dụ về ảnh của một người trong Yale Face Database."
+    },
+    "21.6": {
+      "id": "fig-21-6",
+      "code": "21.6",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-6.jpg",
+      "caption": "Hình 21.6: Các eigenfaces tìm được bằng PCA."
+    },
+    "21.7": {
+      "id": "fig-21-7",
+      "code": "21.7",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-7.jpg",
+      "caption": "Hình 21.7: Hàng trên: các ảnh gốc. Hàng dưới: các ảnh được suy ra từ eigenfaces. Ảnh ở hàng dưới có nhiều nhiễu nhưng vẫn mang những đặc điểm riêng mà mắt người có thể phân biệt được."
+    },
+    "21.8": {
+      "id": "fig-21-8",
+      "code": "21.8",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "src": "/figures/ch21/fig-21-8.jpg",
+      "caption": "Hình 21.8: PCA cho việc xác định các sự kiện bất thường. Giả sử rằng các sự kiện bình thường chiếm đa số và nằm gần trong một không gian con nào đó. Khi đó, nếu làm PCA trên toàn bộ dữ liệu, không gian con thu được gần với không gian con của tập các sự kiện bình thường. Lúc này, các điểm quá xa không gian con này, trong trường hợp này là các điểm màu cam, có thể được coi là các sự kiện bất thường."
+    },
+    "22.1": {
+      "id": "fig-22-1",
+      "code": "22.1",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "src": "/figures/ch22/fig-22-1.jpg",
+      "caption": "Hình 22.1: Chiếu dữ liệu lên các đường thẳng khác nhau. Có hai lớp dữ liệu minh hoạ bởi các điểm màu xanh và đỏ trong không gian hai chiều. Số chiều được giảm về một bằng cách chiếu dữ liệu lên các đường thẳng khác nhau d1 và d2. Trong hai cách chiếu này, phương của d1 gần giống với phương của thành phần chính thứ nhất của dữ liệu, phương của d2 gần với thành phần phụ của dữ liệu nếu dùng PCA. Khi chiếu dữ liệu lên d1, nhiều điểm màu đỏ và xanh bị chồng lấn lên nhau, khiến cho việc phân loại dữ liệu là không khả thi trên đường thẳng này. Ngược lại, khi được chiếu lên d2, dữ liệu của hai lớp được chia thành các cụm tương ứng tách biệt nhau, khiến cho việc phân lớp trở nên đơn giản hơn và hiệu quả hơn. Các đường cong hình chuông thể hiện xấp xỉ phân bố xác suất của dữ liệu hình chiếu trong mỗi lớp."
+    },
+    "22.2": {
+      "id": "fig-22-2",
+      "code": "22.2",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "src": "/figures/ch22/fig-22-2.jpg",
+      "caption": "Hình 22.2: Khoảng cách giữa các kỳ vọng và tổng các phương sai ảnh hưởng tới độ discriminant của dữ liệu. (a) Khoảng cách giữa hai kỳ vọng là lớn nhưng phương sai trong mỗi class cũng lớn, khiến cho hai phân phối chồng lấn lên nhau (phần màu xám). (b) Phương sai cho mỗi class là rất nhỏ nhưng hai kỳ vọng quá gần nhau, khiến khó phân biệt hai class. (c) Khi phương sai đủ nhỏ và khoảng cách giữa hai kỳ vọng đủ lớn, ta thấy rằng dữ liệu discriminative hơn."
+    },
+    "22.3": {
+      "id": "fig-22-3",
+      "code": "22.3",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "src": "/figures/ch22/fig-22-3.jpg",
+      "caption": "Hình 22.3: LDA cho multi-class classification problem. Mục đích cũng là sự khác nhau giữa các thành phần trong một lớp (within-class) là nhỏ và sự khác nhau giữa các lớp là lớn. Các điểm dữ liệu có màu khác nhau thể hiện các lớp khác nhau."
+    },
+    "22.4": {
+      "id": "fig-22-4",
+      "code": "22.4",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "src": "/figures/ch22/fig-22-4.jpg",
+      "caption": "Hình 22.4: Ví dụ minh hoạ về LDA trong không gian hai chiều. Đường thẳng màu lục là đường thẳng mà dữ liệu sẽ được chiếu lên. Ta có thể thấy rằng, nếu chiếu lên đường thẳng này, dữ liệu của hai lớp sẽ nằm về hai phía của một điểm trên đường thẳng đó."
+    },
+    "23.1": {
+      "id": "fig-23-1",
+      "code": "23.1",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-1.jpg",
+      "caption": "Hình 23.1: Các ví dụ về tập lồi."
+    },
+    "23.2": {
+      "id": "fig-23-2",
+      "code": "23.2",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-2.jpg",
+      "caption": "Hình 23.2: Các ví dụ về tập không lồi."
+    },
+    "23.3": {
+      "id": "fig-23-3",
+      "code": "23.3",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-3.jpg",
+      "caption": "Hình 23.3: Hình dạng của các tập hợp bị chặn bởi (a) các pseudo-norm và (b) các norm."
+    },
+    "23.4": {
+      "id": "fig-23-4",
+      "code": "23.4",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-4.jpg",
+      "caption": "Hình 23.4: (a) Giao của các tập lồi là một tập lồi. (b) Giao của các hyperplanes và halfspace là một tập lồi và được gọi là polyhedron (số nhiều là polyhedra)."
+    },
+    "23.5": {
+      "id": "fig-23-5",
+      "code": "23.5",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-5.jpg",
+      "caption": "Hình 23.5: Trái: convex hull của các điểm màu xanh là đa giác lồi nhỏ nhất chứa toàn bộ các điểm này. Phải: convex hull của đa giác lõm nền xanh là hợp của nó và tam giác màu xám phía trên. Hai convex hull không giao nhau này có thể được phân tách hoàn toàn bằng một hyperplane (trong trường hợp này là một đường thẳng)."
+    },
+    "23.6": {
+      "id": "fig-23-6",
+      "code": "23.6",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-6.jpg",
+      "caption": "Hình 23.6: Định nghĩa hàm lồi. Diễn đạt bằng lời, một hàm số là lồi nếu đoạn thẳng nối 2 điểm bất kỳ trên đồ thị của nó không nằm dưới đồ thị đó."
+    },
+    "23.7": {
+      "id": "fig-23-7",
+      "code": "23.7",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-7.jpg",
+      "caption": "Hình 23.7: Ví dụ về Pointwise maximum. Maximum của các hàm lồi là một hàm lồi."
+    },
+    "23.8": {
+      "id": "fig-23-8",
+      "code": "23.8",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-8.jpg",
+      "caption": "Hình 23.8: Ví dụ về các hàm convex một biến."
+    },
+    "23.9": {
+      "id": "fig-23-9",
+      "code": "23.9",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-9.jpg",
+      "caption": "Hình 23.9: Ví dụ về các hàm concave một biến."
+    },
+    "23.10": {
+      "id": "fig-23-10",
+      "code": "23.10",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-10.jpg",
+      "caption": "Hình 23.10: Ví dụ về mặt của các norm hai biến."
+    },
+    "23.11": {
+      "id": "fig-23-11",
+      "code": "23.11",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-11.jpg",
+      "caption": "Hình 23.11: Ví dụ về các hàm hai biến không convex."
+    },
+    "23.12": {
+      "id": "fig-23-12",
+      "code": "23.12",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-12.jpg",
+      "caption": "Hình 23.12: Ví dụ về các level set. Các đường màu càng xanh đậm thì tương ứng với các giá trị càng nhỏ, các đường màu càng đỏ đậm thì tương ứng các giá trị càng lớn."
+    },
+    "23.13": {
+      "id": "fig-23-13",
+      "code": "23.13",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-13.jpg",
+      "caption": "Hình 23.13: Mọi alpha-sublevel sets là convex sets nhưng hàm số là nonconvex."
+    },
+    "23.14": {
+      "id": "fig-23-14",
+      "code": "23.14",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "src": "/figures/ch23/fig-23-14.jpg",
+      "caption": "Hình 23.14: Kiểm tra tính convexity dựa vào đạo hàm bậc nhất. Trái: hàm lồi vì tiếp tuyến tại mọi điểm đều nằm dưới đồ thị hàm số đó, phải: hàm không lồi."
+    },
+    "24.1": {
+      "id": "fig-24-1",
+      "code": "24.1",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "src": "/figures/ch24/fig-24-1.jpg",
+      "caption": "Hình 24.1: Minh hoạ nghiệm cho bài toán canh tác. Phần ngũ giác màu xám thể hiện tập hợp các điểm thoả mãn các ràng buộc. Các đường nét đứt thể hiện các đường đồng mức của hàm mục tiêu với màu càng đỏ tương ứng với giá trị càng cao. Nghiệm tìm được chính là điểm màu xanh, là giao điểm của hình ngũ giác xám và đường đồng mức ứng với giá trị cao nhất."
+    },
+    "24.2": {
+      "id": "fig-24-2",
+      "code": "24.2",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "src": "/figures/ch24/fig-24-2.jpg",
+      "caption": "Hình 24.2: Biểu diễn hình học của điều kiện tối ưu cho hàm mục tiêu khả vi. Các đường nét đứt có màu tương ứng với các level sets (đường đồng mức)."
+    },
+    "24.3": {
+      "id": "fig-24-3",
+      "code": "24.3",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "src": "/figures/ch24/fig-24-3.jpg",
+      "caption": "Hình 24.3: Biểu diễn hình học của linear programming."
+    },
+    "24.4": {
+      "id": "fig-24-4",
+      "code": "24.4",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "src": "/figures/ch24/fig-24-4.jpg",
+      "caption": "Hình 24.4: Biểu diễn hình học của Quadratic Programming."
+    },
+    "24.5": {
+      "id": "fig-24-5",
+      "code": "24.5",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "src": "/figures/ch24/fig-24-5.jpg",
+      "caption": "Hình 24.5: Ví dụ về khoảng cách giữa một điểm và một polyhedron."
+    },
+    "25.1": {
+      "id": "fig-25-1",
+      "code": "25.1",
+      "chapter": "ch25",
+      "pageUrl": "/ch25/duality",
+      "src": "/figures/ch25/fig-25-1.jpg",
+      "caption": "Hình 25.1: Ví dụ về dual function. (a) Đường màu lam đậm thể hiện hàm mục tiêu. Đường nét đứt màu lục thể hiện hàm số ràng buộc. Các đường nét đứt màu đỏ thể hiện dual function ứng với các λ khác nhau. (b) Đường nét đứt thể hiện giá trị tối ưu của bài toán. Đường màu đỏ thể hiện dual function. Với mọi λ, giá trị của hàm dual function nhỏ hơn hoặc bằng giá trị tối ưu của bài toán gốc (source code cho hình vẽ này có thể được tìm thấy tại https://goo.gl/jZiRCp)."
+    },
+    "26.1": {
+      "id": "fig-26-1",
+      "code": "26.1",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "src": "/figures/ch26/fig-26-1.jpg",
+      "caption": "Hình 26.1: Hai lớp dữ liệu đỏ và xanh là linearly separable. Có vô số các đường thẳng có thể phân tách chính xác hai lớp dữ liệu này (Xem thêm Chương 13–Perceptron learning algorithm)."
+    },
+    "26.2": {
+      "id": "fig-26-2",
+      "code": "26.2",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "src": "/figures/ch26/fig-26-2.jpg",
+      "caption": "Hình 26.2: Ý tưởng của SVM. Margin của một lớp được định nghĩa là khoảng cách từ các điểm gần nhất của lớp đó tới mặt phân chia. Margin của hai lớp phải bằng nhau và lớn nhất có thể."
+    },
+    "26.3": {
+      "id": "fig-26-3",
+      "code": "26.3",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "src": "/figures/ch26/fig-26-3.jpg",
+      "caption": "Hình 26.3: Giả sử mặt phân chia có phương trình wTx + b = 0. Không mất tính tổng quát, bằng cách nhân các hệ số w và b với các hằng số phù hợp, ta có thể giả sử rằng điểm gần nhất của lớp màu xanh tới mặt này thoả mãn wTx + b = 1. Khi đó, điểm gần nhất của lớp đỏ thoả mãn wTx + b = −1."
+    },
+    "26.4": {
+      "id": "fig-26-4",
+      "code": "26.4",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "src": "/figures/ch26/fig-26-4.jpg",
+      "caption": "Hình 26.4: Minh hoạ nghiệm tìm được bởi SVM. Tất cả các điểm nằm trong vùng có nền màu lam nhạt sẽ được phân vào cùng lớp với các điểm màu lam. Điều tương tự xảy ra với các điểm nằm trên nền màu đỏ nhạt."
+    },
+    "27.1": {
+      "id": "fig-27-1",
+      "code": "27.1",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-1.jpg",
+      "caption": "Hình 27.1: Hai trường hợp khi support vector machine thuần làm việc không hiệu quả. (a) Hai lớp vẫn linearly separable nhưng một điểm thuộc class này quá gần class kia, điểm này có thể là nhiễu. (b) Dữ liệu hai lớp không linearly separable, mặc dù chúng đã gần linearly separable."
+    },
+    "27.1A": {
+      "id": "fig-27-1",
+      "code": "27.1A",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-1.jpg",
+      "caption": "Hình 27.1: Hai trường hợp khi support vector machine thuần làm việc không hiệu quả. (a) Hai lớp vẫn linearly separable nhưng một điểm thuộc class này quá gần class kia, điểm này có thể là nhiễu. (b) Dữ liệu hai lớp không linearly separable, mặc dù chúng đã gần linearly separable."
+    },
+    "27.1B": {
+      "id": "fig-27-1",
+      "code": "27.1B",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-1.jpg",
+      "caption": "Hình 27.1: Hai trường hợp khi support vector machine thuần làm việc không hiệu quả. (a) Hai lớp vẫn linearly separable nhưng một điểm thuộc class này quá gần class kia, điểm này có thể là nhiễu. (b) Dữ liệu hai lớp không linearly separable, mặc dù chúng đã gần linearly separable."
+    },
+    "27.2": {
+      "id": "fig-27-2",
+      "code": "27.2",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-2.jpg",
+      "caption": "Hình 27.2: Giới thiệu các biến slack ξn. Với các điểm nằm ở khu vực an toàn, ξn = 0. Những điểm nằm trong vùng không an toàn, nhưng vẫn đúng phía so với đường ranh giới (đường nét đứt đậm), tương ứng với các 0 &lt; ξn &lt; 1, ví dụ x2. Những điểm nằm ngược phía với class của chúng so với đường boundary ứng với các ξn &gt; 1, ví dụ như x1 và x3."
+    },
+    "27.3": {
+      "id": "fig-27-3",
+      "code": "27.3",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-3.jpg",
+      "caption": "Hình 27.3: Hinge loss (màu xanh) và zero-one loss (màu đen). Với zero-one loss, những điểm nằm xa margin (hoành độ bằng 1) và boundary (hoành độ bằng 0) được đối xử như nhau. Trong khi đó, với hinge loss, những điểm ở xa về phía trái gây ra mất mát nhiều hơn."
+    },
+    "27.4": {
+      "id": "fig-27-4",
+      "code": "27.4",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-4.jpg",
+      "caption": "Hình 27.4: Các đường phân chia tìm được bởi ba cách khác nhau: a) Thư viện sklearn, b) Giải bài toán đối ngẫu bằng CVXOPT, c) Hàm hinge loss. Các kết quả tìm được gần như giống nhau."
+    },
+    "27.5": {
+      "id": "fig-27-5",
+      "code": "27.5",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "src": "/figures/ch27/fig-27-5.jpg",
+      "caption": "Hình 27.5: Ảnh hưởng của C lên nghiệm của soft-margin SVM. C càng lớn, biên càng nhỏ, và ngược lại."
+    },
+    "28.1": {
+      "id": "fig-28-1",
+      "code": "28.1",
+      "chapter": "ch28",
+      "pageUrl": "/ch28/kernel-svm",
+      "src": "/figures/ch28/fig-28-1.jpg",
+      "caption": "Hình 28.1: Ví dụ về Kernel SVM. (a) Dữ liệu của hai lớp là không phân biệt tuyến tính trong không gian hai chiều. (b) Nếu coi thêm chiều thứ ba là một hàm số của hai chiều còn lại z = x2 + y2, các điểm dữ liệu sẽ được phân bố trên một mặt parabolic và đã hai lớp trở nên linearly separable. Mặt phẳng màu vàng là mặt phân chia, có thể tìm được bởi một hard/soft-margin SVM. (c) Giao điểm của mặt phẳng tìm được và mặt parabolic là một đường ellipse, khi chiếu toàn bộ dữ liệu cũng như đường ellipse này xuống không gian hai chiều ban đầu, ta đã tìm được đường phân chia hai lớp."
+    },
+    "28.2": {
+      "id": "fig-28-2",
+      "code": "28.2",
+      "chapter": "ch28",
+      "pageUrl": "/ch28/kernel-svm",
+      "src": "/figures/ch28/fig-28-2.jpg",
+      "caption": "Hình 28.2: Sử dụng kernel SVM để giải quyết bài toán XOR. (a) sigmoid kernel. (b) polynomial kernel. (c) RBF kernel. Các đường nét liền là các đường phân lớp, ứng với giá trị của biểu thức (28.6) bằng 0. Các đường nét đứt là các đường đồng mức ứng với giá trị của biểu thức (28.6) bằng ±0.5. Trong ba phương pháp, RBF cho kết quả tốt nhất vì chúng cho kết quả đối xứng, hợp lý với dữ liệu bài toán."
+    },
+    "28.3": {
+      "id": "fig-28-3",
+      "code": "28.3",
+      "chapter": "ch28",
+      "pageUrl": "/ch28/kernel-svm",
+      "src": "/figures/ch28/fig-28-3.jpg",
+      "caption": "Hình 28.3: Sử dụng kernel SVM để giải quyết bài toán với dữ liệu gần phân biệt tuyến tính. a) sigmoid kernel. b) polynomial kernel. c) RBF kernel. Các đường nét liền là các đường phân lớp, ứng với giá trị của biểu thức (28.6) bằng 0. Các đường nét đứt là các đường đồng mức ứng với giá trị của biểu thức (28.6) bằng ±0.5. Với bài toán này, polynomial kernel cho kết quả tốt hơn."
+    },
+    "29.1": {
+      "id": "fig-29-1",
+      "code": "29.1",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-1.jpg",
+      "caption": "Hình 29.1: Ví dụ về các bức ảnh trong 10 lớp của bộ dữ liệu CIFAR10."
+    },
+    "29.2": {
+      "id": "fig-29-2",
+      "code": "29.2",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-2.jpg",
+      "caption": "Hình 29.2: Bias trick."
+    },
+    "29.3": {
+      "id": "fig-29-3",
+      "code": "29.3",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-3.jpg",
+      "caption": "Hình 29.3: Ví dụ về cách tính score vector. Khi test, nhãn của dữ liệu được xác định dựa trên class có score cao nhất."
+    },
+    "29.4": {
+      "id": "fig-29-4",
+      "code": "29.4",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-4.jpg",
+      "caption": "Hình 29.4: Mô tả hinge loss trong multi-class SVM. Multi-class SVM ép score của correct class, được minh hoạ bởi điểm màu lam, cao hơn các score khác, minh hoạ bởi các điểm màu lục, một khoảng cách an toàn Δ là đoạn màu đỏ. Những score khác nằm trong vùng an toàn (phía trái của điểm × màu đỏ) sẽ không gây ra mất mát gì, những scores nằm trong hoặc bên phải vùng màu đỏ đã vi phạm quy tắc và cần được xử phạt."
+    },
+    "29.5": {
+      "id": "fig-29-5",
+      "code": "29.5",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-5.jpg",
+      "caption": "Hình 29.5: Mô phỏng cách tính giá trị và đạo hàm của hàm mất mát trong multi-class SVM."
+    },
+    "29.6": {
+      "id": "fig-29-6",
+      "code": "29.6",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-6.jpg",
+      "caption": "Hình 29.6: Lịch sử loss qua các vòng lặp. Ta thấy rằng loss có xu hướng giảm và hội tụ khá nhanh."
+    },
+    "29.7": {
+      "id": "fig-29-7",
+      "code": "29.7",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "src": "/figures/ch29/fig-29-7.jpg",
+      "caption": "Hình 29.7: Minh họa hệ số tìm được dưới dạng các bức ảnh."
+    }
+  },
+  "byId": {
+    "fig-0-1": {
+      "id": "fig-0-1",
+      "chapter": "ch00",
+      "pageUrl": "/ch00/loi-tac-gia",
+      "figCodes": [
+        "0.1"
+      ],
+      "src": "/figures/ch00/fig-0-1.jpg",
+      "caption": "Hình 0.1 Mối quan hệ giữa artificial intelligence, machine learning, và deep learning (Nguồn What's the Difference Between Artificial Intelligence, Machine Learning, and Deep Learning? – https://goo.gl/NNwGCi).",
+      "sha256": "1a5ee1673423ca665820e4a1eb76e0e4c096086653cdf798c9f35345dc851f8f",
+      "missing": false
+    },
+    "fig-1-1": {
+      "id": "fig-1-1",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/on-tap-dai-so-tuyen-tinh",
+      "figCodes": [
+        "1.1"
+      ],
+      "src": "/figures/ch01/fig-1-1.jpg",
+      "caption": "Hình 1.1 Chuyển đổi tọa độ trong các hệ cơ sở khác nhau. Trong hệ toạ độ Oe₁e₂, x có toạ độ là (x₁, x₂). Trong hệ toạ độ Ou₁u₂, x có toạ độ là (y₁, y₂).",
+      "sha256": "d471b9f968ae9af1d4c5f495af6da1461377dd29ed700aa1b4090f2da10d33ff",
+      "missing": false
+    },
+    "fig-1-2": {
+      "id": "fig-1-2",
+      "chapter": "ch01",
+      "pageUrl": "/ch01/on-tap-dai-so-tuyen-tinh",
+      "figCodes": [
+        "1.2"
+      ],
+      "src": "/figures/ch01/fig-1-2.jpg",
+      "caption": "Hình 1.2 Minh họa ℓ₁ norm và ℓ₂ norm trong không gian hai chiều. ℓ₂ norm chính là khoảng cách giữa hai điểm trong mặt phẳng. Trong khi đó ℓ₁ norm là quãng đường ngắn nhất giữa hai điểm nếu chỉ được đi theo các đường song song với các trục tọa độ.",
+      "sha256": "b571d3ca7b3459ac3d4fd5a0eeeb0187a2ea5e6e9f0c99f4207f072f99ba72f6",
+      "missing": false
+    },
+    "fig-2-1": {
+      "id": "fig-2-1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/giai-tich-ma-tran",
+      "figCodes": [
+        "2.1"
+      ],
+      "src": "/figures/ch02/fig-2-1.jpg",
+      "caption": "Hình 2.1 Giải thích cách xấp xỉ đạo hàm bằng hình học.",
+      "sha256": "f56d28f22319fb217cdf60210c644bbe26745e06a52138ea5b031da32cdc9ba2",
+      "missing": false
+    },
+    "fig-3-1": {
+      "id": "fig-3-1",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "figCodes": [
+        "3.1"
+      ],
+      "src": "/figures/ch03/fig-3-1.jpg",
+      "caption": "Hình 3.1: Xác suất đồng thời (phần trung tâm có nền màu lục nhạt), Xác suất biên (phía trên và bên trái) và Xác suất có điều kiện (phía dưới và bên phải).",
+      "sha256": "4c9348c07b64c0e25026ebfa6198ba74eb4118ac76e0d519693ab476a38739be",
+      "missing": false
+    },
+    "fig-3-2": {
+      "id": "fig-3-2",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "figCodes": [
+        "3.2",
+        "3.2A",
+        "3.2B",
+        "3.2C"
+      ],
+      "src": "/figures/ch03/fig-3-2.jpg",
+      "caption": "Hình 3.2: Ví dụ về kỳ vọng và phương sai. (a) Trong không gian một chiều. (b) Trong không gian hai chiều mà hai chiều không tương quan. Trong trường hợp này, ma trận hiệp phương sai là ma trận đường chéo với hai phần tử trên đường chéo là σ₁, σ₂, đây cũng chính là hai trị riêng của ma trận hiệp phương sai và là phương sai của mỗi chiều dữ liệu. (c) Dữ liệu trong không gian hai chiều có tương quan. Theo mỗi chiều, ta có thể tính được kỳ vọng và phương sai. Phương sai càng lớn thì dữ liệu trong chiều đó càng phân tán. Trong ví dụ này, dữ liệu theo chiều thứ hai phân tán nhiều hơn so với chiều thứ nhất.",
+      "sha256": "f2270d910701a14b1de81ef52c9f6ef3f310c4bbe096bf05391deb2c14f5adab",
+      "missing": false
+    },
+    "fig-3-3": {
+      "id": "fig-3-3",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "figCodes": [
+        "3.3",
+        "3.3A",
+        "3.3B"
+      ],
+      "src": "/figures/ch03/fig-3-3.jpg",
+      "caption": "Hình 3.3: Ví dụ về hàm mật độ xác suất của (a) phân phối chuẩn một chiều, và (b) phân phối chuẩn hai chiều.",
+      "sha256": "e5f8d31e53e5fb35844c87ac99e265a3247cc77f8d3d33f779fa7fa47351375a",
+      "missing": false
+    },
+    "fig-3-4": {
+      "id": "fig-3-4",
+      "chapter": "ch03",
+      "pageUrl": "/ch03/on-tap-xac-suat",
+      "figCodes": [
+        "3.4",
+        "3.4A",
+        "3.4B",
+        "3.4C"
+      ],
+      "src": "/figures/ch03/fig-3-4.jpg",
+      "caption": "Hình 3.4: Ví dụ về hàm mật độ xác suất của phân phối Beta. (a) α = β, đồ thị hàm số là đối xứng. (b) α &lt; β, đồ thị hàm số lệch sang trái, chứng tỏ xác suất λ nhỏ là lớn. (c) α &gt; β, đồ thị hàm số lệch sang phải, chứng tỏ xác suất λ lớn là lớn.",
+      "sha256": "df5e1750e4ed9b9fe0328e599e42d28fc518a78f28385ac71a4b7135e4a88ea1",
+      "missing": false
+    },
+    "fig-4-1": {
+      "id": "fig-4-1",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/maximum-likelihood-map",
+      "figCodes": [
+        "4.1"
+      ],
+      "src": "/figures/ch04/fig-4-1.jpg",
+      "caption": "Hình 4.1: Đồ thị hàm mật độ xác suất của phân phối Beta khi α = β và nhận các giá trị khác nhau. Khi cả hai giá trị này lớn, xác suất để λ gần 0.5 sẽ cao hơn.",
+      "sha256": "11411878d5a882ed5739f04d0ef8b3a161a54626d37d2f8a072e4529a6370da2",
+      "missing": false
+    },
+    "fig-6-1": {
+      "id": "fig-6-1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "figCodes": [
+        "6.1"
+      ],
+      "src": "/figures/ch06/fig-6-1.jpg",
+      "caption": "Hình 6.1: Mô hình thường gặp trong các bài toán machine learning.",
+      "sha256": "a9b6fa52d0f5bc5499b50f2a0df88bda13e371b2d9c457cca0588bb290e19590",
+      "missing": false
+    },
+    "fig-6-2": {
+      "id": "fig-6-2",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "figCodes": [
+        "6.2"
+      ],
+      "src": "/figures/ch06/fig-6-2.jpg",
+      "caption": "Hình 6.2: Bag of words cho ảnh chứa mặt người (Nguồn: Bag of visual words model: recognizing object categories (https://goo.gl/EN2oSM)).",
+      "sha256": "324434a146bac2ef7782482188f7005085127c402435797969ada52681c1b826",
+      "missing": false
+    },
+    "fig-6-3": {
+      "id": "fig-6-3",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "figCodes": [
+        "6.3"
+      ],
+      "src": "/figures/ch06/fig-6-3.jpg",
+      "caption": "Hình 6.3: Bag of Words cho ảnh xe hơi (Nguồn: B. Leibe).",
+      "sha256": "ac76877a84d91f798b90a631362510e7589c3f001e6338daf37c9e87c3a2c0fb",
+      "missing": false
+    },
+    "fig-6-4": {
+      "id": "fig-6-4",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/gioi-thieu-feature-engineering",
+      "figCodes": [
+        "6.4"
+      ],
+      "src": "/figures/ch06/fig-6-4.jpg",
+      "caption": "Hình 6.4: Mô hình chung cho các bài toán classification sử dụng Deep Learning. Layer cuối cùng thường là một Fully Connected Layer và thường là một Softmax Regression.",
+      "sha256": "a6d402cab334085fccebd93dff4c1af54b551f3796c0681cb1c64ab81a74ba1d",
+      "missing": false
+    },
+    "fig-7-1": {
+      "id": "fig-7-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/linear-regression",
+      "figCodes": [
+        "7.1"
+      ],
+      "src": "/figures/ch07/fig-7-1.jpg",
+      "caption": "Hình 7.1 Phân bố của các điểm dữ liệu (màu đỏ) và đường thẳng xấp xỉ tìm được bởi linear regression.",
+      "sha256": "b9072ff65d7f7e8e29752d4b459da053727533c7a48748b3eb43927ff5226d70",
+      "missing": false
+    },
+    "fig-7-2": {
+      "id": "fig-7-2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/linear-regression",
+      "figCodes": [
+        "7.2",
+        "7.2A",
+        "7.2B"
+      ],
+      "src": "/figures/ch07/fig-7-2.jpg",
+      "caption": "Hình 7.2 (a) Polynomial regression bậc ba. (b) Linear regression nhạy cảm với nhiễu nhỏ.",
+      "sha256": "87f80a406afb5c38f41712a1976f5b32c5f9dbff906dbf79e9a8b0bdd7f43e75",
+      "missing": false
+    },
+    "fig-8-1": {
+      "id": "fig-8-1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "figCodes": [
+        "8.1",
+        "8.1A",
+        "8.1B",
+        "8.1C",
+        "8.1D"
+      ],
+      "src": "/figures/ch08/fig-8-1.jpg",
+      "caption": "Hình 8.1: Underfitting và overfitting với polynomial regression.",
+      "sha256": "7e84499f31ead67ad308803f12c4e649a51366ba6c934680bb0dffe5303d437d",
+      "missing": false
+    },
+    "fig-8-2": {
+      "id": "fig-8-2",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "figCodes": [
+        "8.2"
+      ],
+      "src": "/figures/ch08/fig-8-2.jpg",
+      "caption": "Hình 8.2: Lựa chọn mô hình dựa trên validation error.",
+      "sha256": "9eac3c1f10006778bb23dd3161782dfd735b102e2daac7d6f9aec905af9c530d",
+      "missing": false
+    },
+    "fig-8-3": {
+      "id": "fig-8-3",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/overfitting",
+      "figCodes": [
+        "8.3"
+      ],
+      "src": "/figures/ch08/fig-8-3.jpg",
+      "caption": "Hình 8.3: Early stopping. Đường màu xanh là training error, màu đỏ là validation error. Trục x thể hiện số lượng vòng lặp, trục y là giá trị error. Thuật toán huấn luyện dừng lại tại vòng lặp mà validation error đạt giá trị nhỏ nhất (Nguồn: Overfitting – Wikipedia).",
+      "sha256": "cab1b09938cc4fe1a1766d0ab470f5aca75e8573b14802c011f1f85c2d6df367",
+      "missing": false
+    },
+    "fig-9-1": {
+      "id": "fig-9-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/k-nearest-neighbors",
+      "figCodes": [
+        "9.1"
+      ],
+      "src": "/figures/ch09/fig-9-1.jpg",
+      "caption": "Hình 9.1: Ví dụ về 1NN. Các hình tròn là các điểm dữ liệu huấn luyện. Các hình khác màu thể hiện các lớp khác nhau. Các vùng nền thể hiện các điểm được phân loại vào lớp có màu tương ứng khi sử dụng 1NN (Nguồn: K-nearest neighbors algorithm – Wikipedia).",
+      "sha256": "fdcd13680beb53b0a25d025c5b8b5c63751c67a013aaf42c82e686cd8cc01efb",
+      "missing": false
+    },
+    "fig-9-2": {
+      "id": "fig-9-2",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/k-nearest-neighbors",
+      "figCodes": [
+        "9.2"
+      ],
+      "src": "/figures/ch09/fig-9-2.jpg",
+      "caption": "Hình 9.2: Ba loại hoa lan trong bộ cơ sở dữ liệu hoa Iris.",
+      "sha256": "3df0779cfffc2a4bcefa717869cc392d3c900b62fc92380b15cc9bc7281c668e",
+      "missing": false
+    },
+    "fig-9-3": {
+      "id": "fig-9-3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/k-nearest-neighbors",
+      "figCodes": [
+        "9.3"
+      ],
+      "src": "/figures/ch09/fig-9-3.jpg",
+      "caption": "Hình 9.3: KNN cho bài toán Regression (Nguồn: Nearest neighbors regression–scikit-learn–https://goo.gl/9VyBF3).",
+      "sha256": "8b40f92538fd844499b77f102771f0ae5effdbad5ec6a431834af9fd10164f0c",
+      "missing": false
+    },
+    "fig-10-1": {
+      "id": "fig-10-1",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.1"
+      ],
+      "src": "/figures/ch10/fig-10-1.jpg",
+      "caption": "Hình 10.1: Ví dụ với ba cụm dữ liệu trong không gian hai chiều.",
+      "sha256": "f5e6c80d3ac13394fb0ea4cca37a00293f7063116cb10978184a14d024c1be9c",
+      "missing": false
+    },
+    "fig-10-2": {
+      "id": "fig-10-2",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.2"
+      ],
+      "src": "/figures/ch10/fig-10-2.jpg",
+      "caption": "Hình 10.2: Thuật toán K-means clustering qua các vòng lặp.",
+      "sha256": "ee3054d1409e765469cce64a6f8ac55687d675e556eb89695b8b6f9e95eb1997",
+      "missing": false
+    },
+    "fig-10-3": {
+      "id": "fig-10-3",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.3"
+      ],
+      "src": "/figures/ch10/fig-10-3.jpg",
+      "caption": "Hình 10.3: 200 mẫu ngẫu nhiên trong bộ cơ sở dữ liệu MNIST.",
+      "sha256": "9d723afd27bb421422283712b784b0d37abd6b027d78e462fcaefcd304e68fbc",
+      "missing": false
+    },
+    "fig-10-4": {
+      "id": "fig-10-4",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.4"
+      ],
+      "src": "/figures/ch10/fig-10-4.jpg",
+      "caption": "Hình 10.4: Ví dụ về chữ số 7 và giá trị các pixel của nó.",
+      "sha256": "231c9a4cf981454dee92b0b0e52536bb2ff62a6d70d5f98454fd6f8bbe982192",
+      "missing": false
+    },
+    "fig-10-5": {
+      "id": "fig-10-5",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.5"
+      ],
+      "src": "/figures/ch10/fig-10-5.jpg",
+      "caption": "Hình 10.5: Hiển thị các centroid (cột đầu) và 20 điểm ngẫu nhiên được phân vào từng cluster. Các chữ số trên mỗi hàng thuộc vào cùng một cluster.",
+      "sha256": "295388c37499341ed39984715346b56e3be8fc86e30fcd8ed5ce3b5a042a68a4",
+      "missing": false
+    },
+    "fig-10-6": {
+      "id": "fig-10-6",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.6"
+      ],
+      "src": "/figures/ch10/fig-10-6.jpg",
+      "caption": "Hình 10.6: Hiển thị các centroid (cột đầu) và 20 điểm gần centroid nhất được phân vào từng cluster. Các chữ số trên mỗi hàng thuộc vào cùng một cluster.",
+      "sha256": "a445aa6cfb022eeb8c7b5a49715cd56bfa99d8eea2bdd24e255727052bbeaefa",
+      "missing": false
+    },
+    "fig-10-7": {
+      "id": "fig-10-7",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.7"
+      ],
+      "src": "/figures/ch10/fig-10-7.jpg",
+      "caption": "Hình 10.7: Ảnh: Trọng Vũ (https://goo.gl/9D8aXW).",
+      "sha256": "8399802e0e99d3d6ab4e7aac32601ccc5370c5e9b3b7828e37b436c71942c5f0",
+      "missing": false
+    },
+    "fig-10-8": {
+      "id": "fig-10-8",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.8"
+      ],
+      "src": "/figures/ch10/fig-10-8.jpg",
+      "caption": "Hình 10.8: Kết quả nhận được sau khi thực hiện K-means clustering cho các điểm dữ liệu. Có ba cluster tương ứng với ba màu đỏ, hồng, đen.",
+      "sha256": "06b5e677a6792c61b9427dc949f90fe1b5416d45a1f6b4e5046d64022e2d71d1",
+      "missing": false
+    },
+    "fig-10-9": {
+      "id": "fig-10-9",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.9"
+      ],
+      "src": "/figures/ch10/fig-10-9.jpg",
+      "caption": "Hình 10.9: Chất lượng nén ảnh với số lượng cluster khác nhau.",
+      "sha256": "0d46a89d064af2a785abaa0eb17bdc837634d52932b28fd3160ae8969834d21d",
+      "missing": false
+    },
+    "fig-10-10": {
+      "id": "fig-10-10",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.10"
+      ],
+      "src": "/figures/ch10/fig-10-10.jpg",
+      "caption": "Hình 10.10: Các giá trị khởi tạo ban đầu khác nhau dẫn đến các nghiệm khác nhau.",
+      "sha256": "f1d180dec72113b82dc893256586bcf1d53669508c4fefaf8209f46c9c39b9a8",
+      "missing": false
+    },
+    "fig-10-11": {
+      "id": "fig-10-11",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.11"
+      ],
+      "src": "/figures/ch10/fig-10-11.jpg",
+      "caption": "Hình 10.11: K-means clustering hoạt động không thực sự tốt trong trường hợp các cluster có số lượng phần tử chênh lệch hoặc các cluster không có dạng hình tròn (cầu).",
+      "sha256": "eb9ff49be90de7b992b672fc8861b6e1e44b091029a55731a5298267a7cf3e7e",
+      "missing": false
+    },
+    "fig-10-12": {
+      "id": "fig-10-12",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/k-means-clustering",
+      "figCodes": [
+        "10.12"
+      ],
+      "src": "/figures/ch10/fig-10-12.jpg",
+      "caption": "Hình 10.12: Một ví dụ về việc K-means clustering phân nhóm sai.",
+      "sha256": "3f6a4b869f1920a347f8ce12065f6f8c903b1f122c88871c2c6bd4eef14d2a56",
+      "missing": false
+    },
+    "fig-11-1": {
+      "id": "fig-11-1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/naive-bayes-classifier",
+      "figCodes": [
+        "11.1"
+      ],
+      "src": "/figures/ch11/fig-11-1.jpg",
+      "caption": "Hình 11.1: Minh họa NBC với Multinomial naive Bayes cho bài toán Bắc hay Nam.",
+      "sha256": "0b3aa2011a2d4ee8b37f31f364de730006284837b3e5d18ae034841d14c61d3e",
+      "missing": false
+    },
+    "fig-12-1": {
+      "id": "fig-12-1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.1"
+      ],
+      "src": "/figures/ch12/fig-12-1.jpg",
+      "caption": "Hình 12.1: Khảo sát sự biến thiên của một đa thức bậc hai.",
+      "sha256": "96a57a37dcaaa023969070deb5bbdc63c7392c1462c1540aa0300cb190c4631e",
+      "missing": false
+    },
+    "fig-12-2": {
+      "id": "fig-12-2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.2"
+      ],
+      "src": "/figures/ch12/fig-12-2.jpg",
+      "caption": "Hình 12.2: Nghiệm tìm được qua các vòng lặp với x₀ = -5, η = 0.1",
+      "sha256": "1df0c520f8635fd98753c7144f3a01ecfb253edea062a6cddaf1370338064685",
+      "missing": false
+    },
+    "fig-12-3": {
+      "id": "fig-12-3",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.3"
+      ],
+      "src": "/figures/ch12/fig-12-3.jpg",
+      "caption": "Hình 12.3: Nghiệm tìm được qua các vòng lặp với x₀ = 5, η = 0.1",
+      "sha256": "00b305300c447b46c21304441637237755284e373d85eb41f412c8e447ab2ba8",
+      "missing": false
+    },
+    "fig-12-4": {
+      "id": "fig-12-4",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.4"
+      ],
+      "src": "/figures/ch12/fig-12-4.jpg",
+      "caption": "Hình 12.4: Nghiệm tìm được qua các vòng lặp với điểm xuất phát x₀ = -5, learning rate η = 0.01.",
+      "sha256": "1c34218501187b44dbdcbf55216ba01e597b90d9c7f932cec142d42264c95b83",
+      "missing": false
+    },
+    "fig-12-5": {
+      "id": "fig-12-5",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.5"
+      ],
+      "src": "/figures/ch12/fig-12-5.jpg",
+      "caption": "Hình 12.5: Nghiệm tìm được qua các vòng lặp với x₀ = -5, η = 0.5",
+      "sha256": "6eaca3018838aa4cd0febdc1e27e8251791e944f3a0eb82e2991448d8d53432f",
+      "missing": false
+    },
+    "fig-12-6": {
+      "id": "fig-12-6",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.6"
+      ],
+      "src": "/figures/ch12/fig-12-6.jpg",
+      "caption": "Hình 12.6: Nghiệm của bài toán linear regression (đường thẳng màu vàng) tìm được bằng thư viện scikit-learn.",
+      "sha256": "632460237830a7aa069bcc8c0d9599f7aa7bb1ccfb4dd68fefa584835e328f39",
+      "missing": false
+    },
+    "fig-12-7": {
+      "id": "fig-12-7",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.7"
+      ],
+      "src": "/figures/ch12/fig-12-7.jpg",
+      "caption": "Hình 12.7: Đường đi nghiệm của linear regression với các learning rate khác nhau.",
+      "sha256": "92f23ab2fdca9443999ec468cee28b0e0bdb97a2505523b71ae298a5cebc2f0c",
+      "missing": false
+    },
+    "fig-12-8": {
+      "id": "fig-12-8",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.8"
+      ],
+      "src": "/figures/ch12/fig-12-8.jpg",
+      "caption": "Hình 12.8: So sánh GD với các hiện tượng vật lý.",
+      "sha256": "0eb9b481cdf81693fb2921a8ed3c63a832768c4d932996dde96d1975f9846b5f",
+      "missing": false
+    },
+    "fig-12-9": {
+      "id": "fig-12-9",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.9"
+      ],
+      "src": "/figures/ch12/fig-12-9.jpg",
+      "caption": "Hình 12.9: GD thông thường.",
+      "sha256": "14eefc76311140a7e905e59c1be982dfbffe837988110f9284f48602653294a3",
+      "missing": false
+    },
+    "fig-12-10": {
+      "id": "fig-12-10",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.10"
+      ],
+      "src": "/figures/ch12/fig-12-10.jpg",
+      "caption": "Hình 12.10: GD với momentum.",
+      "sha256": "e2b048e8be7270657851dcea92657edc656417f0ba69baaa97088715090746e0",
+      "missing": false
+    },
+    "fig-12-11": {
+      "id": "fig-12-11",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.11"
+      ],
+      "src": "/figures/ch12/fig-12-11.jpg",
+      "caption": "Hình 12.11: Ý tưởng của Nesterov accelerated gradient.",
+      "sha256": "3a2b9397c47ac1114627fa042bdde66d59d22573e0ffb226ea1c2fc7400ea758",
+      "missing": false
+    },
+    "fig-12-12": {
+      "id": "fig-12-12",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.12"
+      ],
+      "src": "/figures/ch12/fig-12-12.jpg",
+      "caption": "Hình 12.12: Đường đi của nghiệm cho bài toán linear regression với hai phương pháp gradient descent khác nhau. NAG cho nghiệm mượt hơn và nhanh hơn.",
+      "sha256": "053c16716882d038044f964d6d80629c489cd9e0b76d4655c1ecbf0fb7662e6d",
+      "missing": false
+    },
+    "fig-12-13": {
+      "id": "fig-12-13",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/gradient-descent",
+      "figCodes": [
+        "12.13"
+      ],
+      "src": "/figures/ch12/fig-12-13.jpg",
+      "caption": "Hình 12.13: Ví dụ về giá trị hàm mất mát sau mỗi iteration khi sử dụng mini-batch gradient descent. Hàm mất mát nhảy lên nhảy xuống (fluctuate) sau mỗi lần cập nhật nhưng nhìn chung giảm dần và có xu hướng hội tụ.",
+      "sha256": "9fb72b5d367e250e5753cb40fb18acaa3a750e4b90bd9e7b3e3743fe598f2ab6",
+      "missing": false
+    },
+    "fig-13-1": {
+      "id": "fig-13-1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "figCodes": [
+        "13.1"
+      ],
+      "src": "/figures/ch13/fig-13-1.jpg",
+      "caption": "Hình 13.1: Bài toán phân lớp nhị phân trong không gian hai chiều. (a) Cho hai lớp dữ liệu vuông xanh và tròn đỏ, hãy xác định điểm dữ liệu tam giác xám thuộc lớp nào. (b) Ví dụ về một ranh giới phẳng của hai lớp, điểm tam giác được phân vào lớp đỏ với đường ranh giới này.",
+      "sha256": "8193f68441721eb953918b0009d18d9259932aa07db0bb82102c9de6c7dc0840",
+      "missing": false
+    },
+    "fig-13-2": {
+      "id": "fig-13-2",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "figCodes": [
+        "13.2"
+      ],
+      "src": "/figures/ch13/fig-13-2.jpg",
+      "caption": "Hình 13.2: Ví dụ về các đường thẳng trong không gian hai chiều: (a) một nghiệm của bài toán PLA, (b) không phải nghiệm.",
+      "sha256": "d0f046e9332df2ee1393d4f08e0864c2b4c4a50c890d34f1cdec171ca4ffd5d0",
+      "missing": false
+    },
+    "fig-13-3": {
+      "id": "fig-13-3",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "figCodes": [
+        "13.3"
+      ],
+      "src": "/figures/ch13/fig-13-3.jpg",
+      "caption": "Hình 13.3: Minh họa thuật toán perceptron. Các điểm màu lam thuộc lớp 1, các điểm màu đỏ thuộc lớp −1. Tại mỗi vòng lặp, đường thẳng màu đen là đường ranh giới. Vector màu lục là wt. Điểm được khoanh tròn là một điểm bị phân lớp lỗi xi. Vector màu cam thể hiện vector xi. Vector màu đỏ chính là wt+1. Nếu yi = 1 (màu lam), vector màu đỏ bằng tổng hai vector kia. Nếu yi = −1, vector màu đỏ bằng hiệu hai vector kia.",
+      "sha256": "cef08843ebe8c098632c69b521abccd35e531a0c791079eb3f5ede387124d31c",
+      "missing": false
+    },
+    "fig-13-4": {
+      "id": "fig-13-4",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "figCodes": [
+        "13.4"
+      ],
+      "src": "/figures/ch13/fig-13-4.jpg",
+      "caption": "Hình 13.4: Biểu diễn perceptron và linear regression dưới dạng neural network. (a) perceptron đầy đủ, (b) perceptron thu gọn, (c) linear regression thu gọn.",
+      "sha256": "9e490643fe8c796a62edd461584cd3ae2aad91f80b3c5da551cb60b0edd302e0",
+      "missing": false
+    },
+    "fig-13-5": {
+      "id": "fig-13-5",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "figCodes": [
+        "13.5"
+      ],
+      "src": "/figures/ch13/fig-13-5.jpg",
+      "caption": "Hình 13.5: Cấu trúc của một neuron thần kinh sinh học. Nguồn: Single-Layer Neural Networks and Gradient Descent (https://goo.gl/RjBREb).",
+      "sha256": "d17e0c492a2744af2f22e2a85d14d5162dc5aae7250537d2112d65a2dbefce00",
+      "missing": false
+    },
+    "fig-13-6": {
+      "id": "fig-13-6",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/perceptron",
+      "figCodes": [
+        "13.6"
+      ],
+      "src": "/figures/ch13/fig-13-6.jpg",
+      "caption": "Hình 13.6: Với bài toán phân lớp nhị phân, PLA có thể (a) cho vô số nghiệm, hoặc (b) vô nghiệm thậm chí với chỉ một nhiễu nhỏ.",
+      "sha256": "0deb92c6f73f8424bd537d30707a6395e94c5f540ece8d5237aa839a57f1729e",
+      "missing": false
+    },
+    "fig-14-1": {
+      "id": "fig-14-1",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.1"
+      ],
+      "src": "/figures/ch14/fig-14-1.jpg",
+      "caption": "Hình 14.1: Ví dụ về kết quả thi dựa trên số giờ ôn tập. Trục hoành thể hiện thời gian ôn tập của mỗi sinh viên, trục tung gồm hai giá trị 0/fail (các điểm màu đỏ) và 1/pass (các điểm màu xanh).",
+      "sha256": "bcf34648beb661fdfdd255554e62d0c1302f6e714e9cf1b900bef6dca279a911",
+      "missing": false
+    },
+    "fig-14-2": {
+      "id": "fig-14-2",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.2"
+      ],
+      "src": "/figures/ch14/fig-14-2.jpg",
+      "caption": "Hình 14.2: Một vài ví dụ về các hàm kích hoạt khác nhau.",
+      "sha256": "8ef6f1a4cb2395ac2e78afa2d24586c2dd537eae68eef8977418a5d179c05f5e",
+      "missing": false
+    },
+    "fig-14-3": {
+      "id": "fig-14-3",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.3"
+      ],
+      "src": "/figures/ch14/fig-14-3.jpg",
+      "caption": "Hình 14.3: Nghiệm của logistic regression cho bài toán dự đoán kết quả thi dựa trên thời gian học. (a) Đường màu lục thể hiện xác suất thi đỗ dựa trên thời gian học. Điểm tam giác vàng thể hiện ngưỡng ra quyết định đỗ/trượt. Điểm này có thể thay đổi tuỳ vào bài toán. (b) Giá trị của hàm mất mát qua các vòng lặp. Hàm mất mát giảm rất nhanh và hội tụ rất sớm.",
+      "sha256": "88109d846cbc3610058282ce5722f813e80a199aaf479486fc96760798412857",
+      "missing": false
+    },
+    "fig-14-4": {
+      "id": "fig-14-4",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.4"
+      ],
+      "src": "/figures/ch14/fig-14-4.jpg",
+      "caption": "Hình 14.4: Ví dụ về dữ liệu trong không gian hai chiều và hàm sigmoid trong không gian đó.",
+      "sha256": "6288b722d258f64314cf3d93e99027525d1707f57de88d6946019a1dd383a7c1",
+      "missing": false
+    },
+    "fig-14-5": {
+      "id": "fig-14-5",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.5"
+      ],
+      "src": "/figures/ch14/fig-14-5.jpg",
+      "caption": "Hình 14.5: Ví dụ về Logistic Regression với dữ liệu hai chiều. Vùng màu đỏ càng đậm thể hiện xác suất thuộc lớp dữ liệu đỏ càng cao, vùng màu xanh càng đậm thể hiện xác suất thuộc lớp dữ liệu đỏ càng thấp - tức xác suất thuộc lớp dữ liệu xanh càng cao. Vùng biên giữa hai lớp thể hiện các điểm thuộc vào mỗi lớp với xác suất thấp hơn (độ tin cậy thấp hơn).",
+      "sha256": "f62750e0d03f5f3a1c5bc6ac02acd1981d370a504f6bf38935e06cd3073d653f",
+      "missing": false
+    },
+    "fig-14-6": {
+      "id": "fig-14-6",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.6"
+      ],
+      "src": "/figures/ch14/fig-14-6.jpg",
+      "caption": "Hình 14.6: Biểu diễn linear regression, PLA, và logistic regression dưới dạng neural network.",
+      "sha256": "b31a92c35cbf57768165d7cb4609936b04535404f254cfbf41ac3145a4b9904f",
+      "missing": false
+    },
+    "fig-14-7": {
+      "id": "fig-14-7",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.7"
+      ],
+      "src": "/figures/ch14/fig-14-7.jpg",
+      "caption": "Hình 14.7: Các chữ số bị phân lớp lỗi trong bài toán phân lớp nhị phân với hai chữ số 0 và 1.",
+      "sha256": "6f91de6d27464ecd35b97f89a7b95beb4f046f7013df4b6c8f11b9f02db8fd2e",
+      "missing": false
+    },
+    "fig-14-8": {
+      "id": "fig-14-8",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.8"
+      ],
+      "src": "/figures/ch14/fig-14-8.jpg",
+      "caption": "Hình 14.8: Một số ví dụ về phân phối của các lớp dữ liệu trong bài toán phân lớp đa lớp.",
+      "sha256": "bd651bb45f9a5f40465583c93c527eedca872e9a0534d82d5f3190cbc298f39c",
+      "missing": false
+    },
+    "fig-14-9": {
+      "id": "fig-14-9",
+      "chapter": "ch14",
+      "pageUrl": "/ch14/logistic-regression",
+      "figCodes": [
+        "14.9"
+      ],
+      "src": "/figures/ch14/fig-14-9.jpg",
+      "caption": "Hình 14.9: Mô hình neural networks cho các kỹ thuật sử dụng các bộ phân lớp nhị phân cho bài toán phân lớp đa lớp.",
+      "sha256": "b85e7460f919d83d0b815f6f6d4307d24af44b244e5ebf5f81ed89bfb981b3d3",
+      "missing": false
+    },
+    "fig-15-1": {
+      "id": "fig-15-1",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "figCodes": [
+        "15.1"
+      ],
+      "src": "/figures/ch15/fig-15-1.jpg",
+      "caption": "Hình 15.1: Phân lớp đa lớp với logistic regression và one-vs-rest.",
+      "sha256": "cc27f74c43d8e3dd0441f627861ff1672fb4b89decf9349eb426e4e6150a4c54",
+      "missing": false
+    },
+    "fig-15-2": {
+      "id": "fig-15-2",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "figCodes": [
+        "15.2"
+      ],
+      "src": "/figures/ch15/fig-15-2.jpg",
+      "caption": "Hình 15.2: Mô hình softmax regression dưới dạng neural network.",
+      "sha256": "741a840b35180be184254c5ad872e703fae522da19175f6ab701a66c7e79c67e",
+      "missing": false
+    },
+    "fig-15-3": {
+      "id": "fig-15-3",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "figCodes": [
+        "15.3"
+      ],
+      "src": "/figures/ch15/fig-15-3.jpg",
+      "caption": "Hình 15.3: Một số ví dụ về đầu vào và đầu ra của hàm softmax.",
+      "sha256": "b03dc94e76f80e81e6b7db406b94951fad9ca473a0b6652cb905376955bb7137",
+      "missing": false
+    },
+    "fig-15-4": {
+      "id": "fig-15-4",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "figCodes": [
+        "15.4"
+      ],
+      "src": "/figures/ch15/fig-15-4.jpg",
+      "caption": "Hình 15.4: So sánh giữa hàm cross entropy và hàm bình phương khoảng cách. Các điểm màu lục thể hiện các giá trị nhỏ nhất của mỗi hàm.",
+      "sha256": "cd5e4325f3dfb82b588392deb04ca90ead62c06c716ab08224af2e4dfedd0084",
+      "missing": false
+    },
+    "fig-15-5": {
+      "id": "fig-15-5",
+      "chapter": "ch15",
+      "pageUrl": "/ch15/softmax-regression",
+      "figCodes": [
+        "15.5"
+      ],
+      "src": "/figures/ch15/fig-15-5.jpg",
+      "caption": "Hình 15.5: Ví dụ về sử dụng softmax regression cho năm lớp dữ liệu. (a) Nghiệm qua các epoches. (b) Kết quả phân lớp cuối cùng.",
+      "sha256": "22f2231ce105239930145386fdfbeabf5a04848aeb5cc9c75f2325e50a70326c",
+      "missing": false
+    },
+    "fig-16-1": {
+      "id": "fig-16-1",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.1"
+      ],
+      "src": "/figures/ch16/fig-16-1.jpg",
+      "caption": "Hình 16.1: Biểu diễn các hàm logic cơ bản sử dụng perceptron learning algorithm.",
+      "sha256": "1783ca80cb406a77d66c47227035b2bc575f3e1a0a6f019652d940555fa53510",
+      "missing": false
+    },
+    "fig-16-2": {
+      "id": "fig-16-2",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.2"
+      ],
+      "src": "/figures/ch16/fig-16-2.jpg",
+      "caption": "Hình 16.2: Ba perceptron biểu diễn hàm XOR.",
+      "sha256": "efaa50586424f1833be078e254cd3dcea11a83c3dc8bf50e1cfd6047fa86cf0f",
+      "missing": false
+    },
+    "fig-16-3": {
+      "id": "fig-16-3",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.3"
+      ],
+      "src": "/figures/ch16/fig-16-3.jpg",
+      "caption": "Hình 16.3: MLP với hai hidden layers (các biases đã bị ẩn).",
+      "sha256": "11ff05b08307e1847fbba914d6cae9dc0fef6279cb876196c64670af10e47f0d",
+      "missing": false
+    },
+    "fig-16-4": {
+      "id": "fig-16-4",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.4"
+      ],
+      "src": "/figures/ch16/fig-16-4.jpg",
+      "caption": "Hình 16.4: Các ký hiệu sử dụng trong multilayer neural network.",
+      "sha256": "f282ffda827b76372c17ba109f12ee785e4bab220b0be61b1d416974cac82370",
+      "missing": false
+    },
+    "fig-16-5": {
+      "id": "fig-16-5",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.5"
+      ],
+      "src": "/figures/ch16/fig-16-5.jpg",
+      "caption": "Hình 16.5: Ví dụ về đồ thị của hàm (a)sigmoid và (b)tanh.",
+      "sha256": "e7975ec5ceab33c118eeeca3db31945c61343efe109f1f6ac53d9e8e8c8c6a2c",
+      "missing": false
+    },
+    "fig-16-6": {
+      "id": "fig-16-6",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.6"
+      ],
+      "src": "/figures/ch16/fig-16-6.jpg",
+      "caption": "Hình 16.6: Hàm ReLU và tốc độ hội tụ khi so sánh với hàm tanh.",
+      "sha256": "944b8cf394a8a6a80db82fb695d3c9ce1b8f56fa1bbf4a90c87226e11049e4b3",
+      "missing": false
+    },
+    "fig-16-7": {
+      "id": "fig-16-7",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.7"
+      ],
+      "src": "/figures/ch16/fig-16-7.jpg",
+      "caption": "Hình 16.7: Mô phỏng cách tính backpropagation. Layer cuối có thể là output layer.",
+      "sha256": "fb757a0e33cf8811cce02dc2bdfe310d82eb2da7829dc89a00beba1d55e39d8d",
+      "missing": false
+    },
+    "fig-16-8": {
+      "id": "fig-16-8",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.8"
+      ],
+      "src": "/figures/ch16/fig-16-8.jpg",
+      "caption": "Hình 16.8: Dữ liệu giả trong không gian hai chiều và ví dụ về các ranh giới tốt.",
+      "sha256": "93cafc996b960cf345eaefa51601494398ee0ed1e78a5d8388fda58e2855aeb3",
+      "missing": false
+    },
+    "fig-16-9": {
+      "id": "fig-16-9",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.9"
+      ],
+      "src": "/figures/ch16/fig-16-9.jpg",
+      "caption": "Hình 16.9: Multilayer neural network với input layer có hai unit (bias đã được ẩn), một hidden layer với hàm kích hoạt ReLU (có thể có số lượng hidden unit tuỳ ý), và output layer là một softmax regression với ba phần tử đại diện cho ba lớp dữ liệu.",
+      "sha256": "2099036571188b9ec30ad654da5beb8f809940c97f66a02481924bb11b001039",
+      "missing": false
+    },
+    "fig-16-10": {
+      "id": "fig-16-10",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.10"
+      ],
+      "src": "/figures/ch16/fig-16-10.jpg",
+      "caption": "Hình 16.10: Kết quả với số lượng units trong hidden layer là khác nhau.",
+      "sha256": "fa2cc22d61263f6d28c606f3e832a95738c4198249221b1163c3016bb71cdfd5",
+      "missing": false
+    },
+    "fig-16-11": {
+      "id": "fig-16-11",
+      "chapter": "ch16",
+      "pageUrl": "/ch16/multilayer-neural-network-backpropagation",
+      "figCodes": [
+        "16.11"
+      ],
+      "src": "/figures/ch16/fig-16-11.jpg",
+      "caption": "Hình 16.11: Kết quả với các giá trị alpha khác nhau.",
+      "sha256": "ebbeb57d9b96e1c148783aa4c4f42d441f5cc96f801b371432e1628d9133f8fd",
+      "missing": false
+    },
+    "fig-17-1": {
+      "id": "fig-17-1",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/content-based-recommendation",
+      "figCodes": [
+        "17.1"
+      ],
+      "src": "/figures/ch17/fig-17-1.jpg",
+      "caption": "Hình 17.1: Ví dụ về utility matrix với hệ thống khuyến nghị bài hát. Các bài hát (item) được người dùng (user) đánh giá theo mức độ từ 0 đến 5 sao. Các dấu '?' nền màu xám ứng với việc dữ liệu chưa tồn tại trong cơ sở dữ liệu. Recommendation system cần phải tự điền các giá trị này.",
+      "sha256": "bc10fa35ed2552b460b7d9619d5508205de3d487e912f756a56647752a53a11f",
+      "missing": false
+    },
+    "fig-17-2": {
+      "id": "fig-17-2",
+      "chapter": "ch17",
+      "pageUrl": "/ch17/content-based-recommendation",
+      "figCodes": [
+        "17.2"
+      ],
+      "src": "/figures/ch17/fig-17-2.jpg",
+      "caption": "Hình 17.2: Giả sử feature vector cho mỗi sản phẩm được cho trong cột cuối cùng. Với mỗi người dùng, chúng ta cần tìm một mô hình θi tương ứng sao cho mô hình thu được là tốt nhất.",
+      "sha256": "fc1c1300abe2497a040e277e2dfbf0aac47e793dc49ee24e5bcc7e0e0bf8cfa1",
+      "missing": false
+    },
+    "fig-18-1": {
+      "id": "fig-18-1",
+      "chapter": "ch18",
+      "pageUrl": "/ch18/neighborhood-based-collaborative-filtering",
+      "figCodes": [
+        "18.1"
+      ],
+      "src": "/figures/ch18/fig-18-1.jpg",
+      "caption": "Hình 18.1: Ví dụ về utility matrix dựa trên số sao một user đánh giá một item. Một cách trực quan, hành vi của u0 giống với u1 hơn là u2, u3, u4, u5, u6. Từ đó có thể dự đoán rằng u0 sẽ quan tâm tới i2 vì u1 cũng quan tâm tới item này.",
+      "sha256": "c7e8fbcb4137d925ebaec8859df5fe1fae173f681af68c0a5ea0c50889d280ea",
+      "missing": false
+    },
+    "fig-18-2": {
+      "id": "fig-18-2",
+      "chapter": "ch18",
+      "pageUrl": "/ch18/neighborhood-based-collaborative-filtering",
+      "figCodes": [
+        "18.2"
+      ],
+      "src": "/figures/ch18/fig-18-2.jpg",
+      "caption": "Hình 18.2: Ví dụ mô tả User-user Collaborative Filtering. a) Utility Matrix ban đầu. b) Utility Matrix đã được chuẩn hoá. c) User similarity matrix. d) Dự đoán các (normalized) ratings còn thiếu. e) Ví dụ về cách dự đoán normalized rating của u1 cho i1. f) Dự đoán các (denormalized) ratings còn thiếu.",
+      "sha256": "6b090f9c23d7f4d53c63b353f33c8d7178998595b58c314c64bfbfd8b92f6dc6",
+      "missing": false
+    },
+    "fig-18-3": {
+      "id": "fig-18-3",
+      "chapter": "ch18",
+      "pageUrl": "/ch18/neighborhood-based-collaborative-filtering",
+      "figCodes": [
+        "18.3"
+      ],
+      "src": "/figures/ch18/fig-18-3.jpg",
+      "caption": "Hình 18.3: Ví dụ mô tả item-item CF. a) Ma trận utility ban đầu. b) Ma trận utility đã được chuẩn hoá. c) Item similarity matrix. d) Dự đoán các (normalized) rating còn thiếu.",
+      "sha256": "e8ea430fbcdd49e124a126db02ca7511a0c83ac42084854b8f5ed88f87648e3a",
+      "missing": false
+    },
+    "fig-19-1": {
+      "id": "fig-19-1",
+      "chapter": "ch19",
+      "pageUrl": "/ch19/matrix-factorization-collaborative-filtering",
+      "figCodes": [
+        "19.1"
+      ],
+      "src": "/figures/ch19/fig-19-1.jpg",
+      "caption": "Hình 19.1: Matrix factorization. Ma trận utility Y ∈ ℝM×N được phân tích thành tích của hai ma trận X ∈ ℝK×M và W ∈ ℝK×N.",
+      "sha256": "9882761f3be57e88c527697355f74eadb527fcd82a3b1fd73d168406d36c6f1d",
+      "missing": false
+    },
+    "fig-20-1": {
+      "id": "fig-20-1",
+      "chapter": "ch20",
+      "pageUrl": "/ch20/singular-value-decomposition",
+      "figCodes": [
+        "20.1"
+      ],
+      "src": "/figures/ch20/fig-20-1.jpg",
+      "caption": "Hình 20.1: SVD cho ma trận A khi: m &lt; n (hình trên), và m &gt; n (hình dưới). Σ là một ma trận đường chéo với các phần tử trên đó giảm dần và không âm. Màu đỏ càng đậm thể hiện giá trị càng cao. Các ô màu trắng trên ma trận này thể hiện giá trị 0.",
+      "sha256": "efddf2fc31af975cb85da3125a2a1006cea86f8aaceb829ea5220427f6d0885f",
+      "missing": false
+    },
+    "fig-20-2": {
+      "id": "fig-20-2",
+      "chapter": "ch20",
+      "pageUrl": "/ch20/singular-value-decomposition",
+      "figCodes": [
+        "20.2"
+      ],
+      "src": "/figures/ch20/fig-20-2.jpg",
+      "caption": "Hình 20.2: Biểu diễn SVD dạng thu gọn và biểu diễn ma trận dưới dạng tổng các ma trận có rank bằng 1. Các khối ma trận đặt cạnh nhau thể hiện phép nhân ma trận.",
+      "sha256": "1edd915f6a5b010335a4382894cd2b8435e6d71359357534defcbd1ed0ade1f8",
+      "missing": false
+    },
+    "fig-20-3": {
+      "id": "fig-20-3",
+      "chapter": "ch20",
+      "pageUrl": "/ch20/singular-value-decomposition",
+      "figCodes": [
+        "20.3"
+      ],
+      "src": "/figures/ch20/fig-20-3.jpg",
+      "caption": "Hình 20.3: Ví dụ về SVD cho ảnh. (a) Bức ảnh gốc là một ảnh xám, là một ma trận cỡ 960 × 1440. (b) Giá trị của các singular values của ma trận ảnh theo logscale. Có thể thấy rằng các singular value giảm nhanh ở khoảng k = 200. (c) Biểu diễn lượng thông tin được giữ lại khi chọn các k khác nhau. Có thể nhận thấy từ khoảng k = 200, lượng thông tin giữ lại là gần bằng 1. Vậy ta có thể xấp xỉ ma trận ảnh này bằng một ma trận có rank nhỏ hơn. (d), (e), (f) Các ảnh xấp xỉ với k lần lượt là 5, 50, 100.",
+      "sha256": "f58d5f4b723d2568b27c4a99bfdc96f4dcb7c7e61a857822a89e5f8b56bbc475",
+      "missing": false
+    },
+    "fig-21-1": {
+      "id": "fig-21-1",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.1"
+      ],
+      "src": "/figures/ch21/fig-21-1.jpg",
+      "caption": "Hình 21.1: Ví dụ về phương sai của dữ liệu trong không gian hai chiều. (a) Chiều thứ hai có phương sai (tỉ lệ với độ rộng của đường hình chuông) nhỏ hơn chiều thứ nhất. (b) Cả hai chiều có phương sai đáng kể. Phương sai của mỗi chiều là phương sai của thành phần tương ứng được lấy trên toàn bộ dữ liệu. Phương sai tỉ lệ thuận với độ phân tán của dữ liệu.",
+      "sha256": "ed8756902d16f9144de7b6d075110f0e28b575792fcf6b2ce87afc947daddd8c",
+      "missing": false
+    },
+    "fig-21-2": {
+      "id": "fig-21-2",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.2"
+      ],
+      "src": "/figures/ch21/fig-21-2.jpg",
+      "caption": "Hình 21.2: Ý tưởng chính của PCA: Tìm một hệ trực chuẩn mới sao cho trong hệ này, các thành phần quan trọng nhất nằm trong K thành phần đầu tiên.",
+      "sha256": "518c21892922f05e526eef4d6375d687634041e18a2c9f0b23b4bccd256a9c5a",
+      "missing": false
+    },
+    "fig-21-3": {
+      "id": "fig-21-3",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.3"
+      ],
+      "src": "/figures/ch21/fig-21-3.jpg",
+      "caption": "Hình 21.3: PCA có thể được coi là phương pháp đi tìm một hệ cơ sở trực chuẩn đóng vai trò một phép xoay, sao cho trong hệ cơ sở mới này, phương sai theo một số chiều nào đó là rất nhỏ, và ta có thể bỏ qua.",
+      "sha256": "784f39d1efa5b6faa1ad27a2e8f1f64b06f68685e4bd073330427910e8240c50",
+      "missing": false
+    },
+    "fig-21-4": {
+      "id": "fig-21-4",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.4"
+      ],
+      "src": "/figures/ch21/fig-21-4.jpg",
+      "caption": "Hình 21.4: Các bước thực hiện PCA.",
+      "sha256": "2b8f45cb6ec936b248683c529b27b4de20e3010bac482359b7ef030e7204da80",
+      "missing": false
+    },
+    "fig-21-5": {
+      "id": "fig-21-5",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.5"
+      ],
+      "src": "/figures/ch21/fig-21-5.jpg",
+      "caption": "Hình 21.5: Ví dụ về ảnh của một người trong Yale Face Database.",
+      "sha256": "69b8e27e070d78c6311a51e0df9a23cf67cfecebe7e2d9cdbe2176820c69ac59",
+      "missing": false
+    },
+    "fig-21-6": {
+      "id": "fig-21-6",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.6"
+      ],
+      "src": "/figures/ch21/fig-21-6.jpg",
+      "caption": "Hình 21.6: Các eigenfaces tìm được bằng PCA.",
+      "sha256": "d0696fa250ea54573548fbc65baf307e68d04445877c03b81579c5c02aa603da",
+      "missing": false
+    },
+    "fig-21-7": {
+      "id": "fig-21-7",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.7"
+      ],
+      "src": "/figures/ch21/fig-21-7.jpg",
+      "caption": "Hình 21.7: Hàng trên: các ảnh gốc. Hàng dưới: các ảnh được suy ra từ eigenfaces. Ảnh ở hàng dưới có nhiều nhiễu nhưng vẫn mang những đặc điểm riêng mà mắt người có thể phân biệt được.",
+      "sha256": "401ebbfc77818e093400cb7261e5a06dd0b94868fb3ad5ecf2e789d7ec2656be",
+      "missing": false
+    },
+    "fig-21-8": {
+      "id": "fig-21-8",
+      "chapter": "ch21",
+      "pageUrl": "/ch21/principal-component-analysis",
+      "figCodes": [
+        "21.8"
+      ],
+      "src": "/figures/ch21/fig-21-8.jpg",
+      "caption": "Hình 21.8: PCA cho việc xác định các sự kiện bất thường. Giả sử rằng các sự kiện bình thường chiếm đa số và nằm gần trong một không gian con nào đó. Khi đó, nếu làm PCA trên toàn bộ dữ liệu, không gian con thu được gần với không gian con của tập các sự kiện bình thường. Lúc này, các điểm quá xa không gian con này, trong trường hợp này là các điểm màu cam, có thể được coi là các sự kiện bất thường.",
+      "sha256": "7b7adfd718094981db226007e8125d8c53fe3f2bc709ddeb79628ffddfb8fe07",
+      "missing": false
+    },
+    "fig-22-1": {
+      "id": "fig-22-1",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "figCodes": [
+        "22.1"
+      ],
+      "src": "/figures/ch22/fig-22-1.jpg",
+      "caption": "Hình 22.1: Chiếu dữ liệu lên các đường thẳng khác nhau. Có hai lớp dữ liệu minh hoạ bởi các điểm màu xanh và đỏ trong không gian hai chiều. Số chiều được giảm về một bằng cách chiếu dữ liệu lên các đường thẳng khác nhau d1 và d2. Trong hai cách chiếu này, phương của d1 gần giống với phương của thành phần chính thứ nhất của dữ liệu, phương của d2 gần với thành phần phụ của dữ liệu nếu dùng PCA. Khi chiếu dữ liệu lên d1, nhiều điểm màu đỏ và xanh bị chồng lấn lên nhau, khiến cho việc phân loại dữ liệu là không khả thi trên đường thẳng này. Ngược lại, khi được chiếu lên d2, dữ liệu của hai lớp được chia thành các cụm tương ứng tách biệt nhau, khiến cho việc phân lớp trở nên đơn giản hơn và hiệu quả hơn. Các đường cong hình chuông thể hiện xấp xỉ phân bố xác suất của dữ liệu hình chiếu trong mỗi lớp.",
+      "sha256": "35a152ed5e7be0bcacfe7c1dfdc8cb7e823fd5f98957c247277b7de20a9555e2",
+      "missing": false
+    },
+    "fig-22-2": {
+      "id": "fig-22-2",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "figCodes": [
+        "22.2"
+      ],
+      "src": "/figures/ch22/fig-22-2.jpg",
+      "caption": "Hình 22.2: Khoảng cách giữa các kỳ vọng và tổng các phương sai ảnh hưởng tới độ discriminant của dữ liệu. (a) Khoảng cách giữa hai kỳ vọng là lớn nhưng phương sai trong mỗi class cũng lớn, khiến cho hai phân phối chồng lấn lên nhau (phần màu xám). (b) Phương sai cho mỗi class là rất nhỏ nhưng hai kỳ vọng quá gần nhau, khiến khó phân biệt hai class. (c) Khi phương sai đủ nhỏ và khoảng cách giữa hai kỳ vọng đủ lớn, ta thấy rằng dữ liệu discriminative hơn.",
+      "sha256": "6b3b3a1c83471f66dc457034aef4dfc34816a667b08ff53739af9780b4b3b582",
+      "missing": false
+    },
+    "fig-22-3": {
+      "id": "fig-22-3",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "figCodes": [
+        "22.3"
+      ],
+      "src": "/figures/ch22/fig-22-3.jpg",
+      "caption": "Hình 22.3: LDA cho multi-class classification problem. Mục đích cũng là sự khác nhau giữa các thành phần trong một lớp (within-class) là nhỏ và sự khác nhau giữa các lớp là lớn. Các điểm dữ liệu có màu khác nhau thể hiện các lớp khác nhau.",
+      "sha256": "e1df62fc4721101de3529607de5e1f7a229c5f8ac65ce2f36b936c249d24edf2",
+      "missing": false
+    },
+    "fig-22-4": {
+      "id": "fig-22-4",
+      "chapter": "ch22",
+      "pageUrl": "/ch22/linear-discriminant-analysis",
+      "figCodes": [
+        "22.4"
+      ],
+      "src": "/figures/ch22/fig-22-4.jpg",
+      "caption": "Hình 22.4: Ví dụ minh hoạ về LDA trong không gian hai chiều. Đường thẳng màu lục là đường thẳng mà dữ liệu sẽ được chiếu lên. Ta có thể thấy rằng, nếu chiếu lên đường thẳng này, dữ liệu của hai lớp sẽ nằm về hai phía của một điểm trên đường thẳng đó.",
+      "sha256": "acd88cbd21680108b0b921cf09585cafa99e585756c20fdb3d5e4c567eff8acb",
+      "missing": false
+    },
+    "fig-23-1": {
+      "id": "fig-23-1",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.1"
+      ],
+      "src": "/figures/ch23/fig-23-1.jpg",
+      "caption": "Hình 23.1: Các ví dụ về tập lồi.",
+      "sha256": "6d42523ae69170edb763659a09969d649c4ca050b2ecaaf916540a2d5b1f26b7",
+      "missing": false
+    },
+    "fig-23-2": {
+      "id": "fig-23-2",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.2"
+      ],
+      "src": "/figures/ch23/fig-23-2.jpg",
+      "caption": "Hình 23.2: Các ví dụ về tập không lồi.",
+      "sha256": "476bcd990b040ae63db49f947418d8f420871d933365a6fbac02de15395d6766",
+      "missing": false
+    },
+    "fig-23-3": {
+      "id": "fig-23-3",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.3"
+      ],
+      "src": "/figures/ch23/fig-23-3.jpg",
+      "caption": "Hình 23.3: Hình dạng của các tập hợp bị chặn bởi (a) các pseudo-norm và (b) các norm.",
+      "sha256": "1bc8900dc827f560c33f32e64845edd77b79e4f8c56bd781379127f79a822eb9",
+      "missing": false
+    },
+    "fig-23-4": {
+      "id": "fig-23-4",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.4"
+      ],
+      "src": "/figures/ch23/fig-23-4.jpg",
+      "caption": "Hình 23.4: (a) Giao của các tập lồi là một tập lồi. (b) Giao của các hyperplanes và halfspace là một tập lồi và được gọi là polyhedron (số nhiều là polyhedra).",
+      "sha256": "db95536de56b35b3d094ffaa0cc00be2b543bfcc48494781698530c001c8c6c9",
+      "missing": false
+    },
+    "fig-23-5": {
+      "id": "fig-23-5",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.5"
+      ],
+      "src": "/figures/ch23/fig-23-5.jpg",
+      "caption": "Hình 23.5: Trái: convex hull của các điểm màu xanh là đa giác lồi nhỏ nhất chứa toàn bộ các điểm này. Phải: convex hull của đa giác lõm nền xanh là hợp của nó và tam giác màu xám phía trên. Hai convex hull không giao nhau này có thể được phân tách hoàn toàn bằng một hyperplane (trong trường hợp này là một đường thẳng).",
+      "sha256": "02560a46fde7a4ed3ef861b6c84cd26b08481b1b74c3a677422c8dcfe802b05d",
+      "missing": false
+    },
+    "fig-23-6": {
+      "id": "fig-23-6",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.6"
+      ],
+      "src": "/figures/ch23/fig-23-6.jpg",
+      "caption": "Hình 23.6: Định nghĩa hàm lồi. Diễn đạt bằng lời, một hàm số là lồi nếu đoạn thẳng nối 2 điểm bất kỳ trên đồ thị của nó không nằm dưới đồ thị đó.",
+      "sha256": "cdbc965639e0a7c4511332c244e7189b2d7e376eefec00ba1ec2cfc82891eec4",
+      "missing": false
+    },
+    "fig-23-7": {
+      "id": "fig-23-7",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.7"
+      ],
+      "src": "/figures/ch23/fig-23-7.jpg",
+      "caption": "Hình 23.7: Ví dụ về Pointwise maximum. Maximum của các hàm lồi là một hàm lồi.",
+      "sha256": "bcef967853bec210218c9d2776bcc44c75c9ea5baa93657a8eb9fa1aa4ff0af6",
+      "missing": false
+    },
+    "fig-23-8": {
+      "id": "fig-23-8",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.8"
+      ],
+      "src": "/figures/ch23/fig-23-8.jpg",
+      "caption": "Hình 23.8: Ví dụ về các hàm convex một biến.",
+      "sha256": "0adbf9a05ff29845aca8f5151b86d76a0a58c7fdb5c0dfce95872fbfefe4aa2d",
+      "missing": false
+    },
+    "fig-23-9": {
+      "id": "fig-23-9",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.9"
+      ],
+      "src": "/figures/ch23/fig-23-9.jpg",
+      "caption": "Hình 23.9: Ví dụ về các hàm concave một biến.",
+      "sha256": "21c7ec8b9170d2cecbd18398ed3d12110fd2e4a48a45e630070b1f47c098d5f7",
+      "missing": false
+    },
+    "fig-23-10": {
+      "id": "fig-23-10",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.10"
+      ],
+      "src": "/figures/ch23/fig-23-10.jpg",
+      "caption": "Hình 23.10: Ví dụ về mặt của các norm hai biến.",
+      "sha256": "33591aede415db94939220a842e795d8a8db0db33321340a6d088ae058b1d113",
+      "missing": false
+    },
+    "fig-23-11": {
+      "id": "fig-23-11",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.11"
+      ],
+      "src": "/figures/ch23/fig-23-11.jpg",
+      "caption": "Hình 23.11: Ví dụ về các hàm hai biến không convex.",
+      "sha256": "9b647f08d5fb9685e34f2f8f105b03ccbf3ae8486765b9d2ad85d52d6ebbaed1",
+      "missing": false
+    },
+    "fig-23-12": {
+      "id": "fig-23-12",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.12"
+      ],
+      "src": "/figures/ch23/fig-23-12.jpg",
+      "caption": "Hình 23.12: Ví dụ về các level set. Các đường màu càng xanh đậm thì tương ứng với các giá trị càng nhỏ, các đường màu càng đỏ đậm thì tương ứng các giá trị càng lớn.",
+      "sha256": "1340a9da85086ea226d387c000f0a130bef37fe886876764af457ab3965a493b",
+      "missing": false
+    },
+    "fig-23-13": {
+      "id": "fig-23-13",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.13"
+      ],
+      "src": "/figures/ch23/fig-23-13.jpg",
+      "caption": "Hình 23.13: Mọi alpha-sublevel sets là convex sets nhưng hàm số là nonconvex.",
+      "sha256": "539a30fcb35910cfcf9c549e63307d044090adbdc1a86258d9798288d688cb16",
+      "missing": false
+    },
+    "fig-23-14": {
+      "id": "fig-23-14",
+      "chapter": "ch23",
+      "pageUrl": "/ch23/tap-loi-va-ham-loi",
+      "figCodes": [
+        "23.14"
+      ],
+      "src": "/figures/ch23/fig-23-14.jpg",
+      "caption": "Hình 23.14: Kiểm tra tính convexity dựa vào đạo hàm bậc nhất. Trái: hàm lồi vì tiếp tuyến tại mọi điểm đều nằm dưới đồ thị hàm số đó, phải: hàm không lồi.",
+      "sha256": "c0c317941b4103a35b693fe82146408aff206ca9ff565266a1a957908126bf51",
+      "missing": false
+    },
+    "fig-24-1": {
+      "id": "fig-24-1",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "figCodes": [
+        "24.1"
+      ],
+      "src": "/figures/ch24/fig-24-1.jpg",
+      "caption": "Hình 24.1: Minh hoạ nghiệm cho bài toán canh tác. Phần ngũ giác màu xám thể hiện tập hợp các điểm thoả mãn các ràng buộc. Các đường nét đứt thể hiện các đường đồng mức của hàm mục tiêu với màu càng đỏ tương ứng với giá trị càng cao. Nghiệm tìm được chính là điểm màu xanh, là giao điểm của hình ngũ giác xám và đường đồng mức ứng với giá trị cao nhất.",
+      "sha256": "28d0cfa1981048cf34b7ef41872bde395e625167477cbe980c07c73c9b7d9be1",
+      "missing": false
+    },
+    "fig-24-2": {
+      "id": "fig-24-2",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "figCodes": [
+        "24.2"
+      ],
+      "src": "/figures/ch24/fig-24-2.jpg",
+      "caption": "Hình 24.2: Biểu diễn hình học của điều kiện tối ưu cho hàm mục tiêu khả vi. Các đường nét đứt có màu tương ứng với các level sets (đường đồng mức).",
+      "sha256": "f729a31d7a9e054468941ef054dff7fce8694a2cb4273f0dba33ea57487851a6",
+      "missing": false
+    },
+    "fig-24-3": {
+      "id": "fig-24-3",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "figCodes": [
+        "24.3"
+      ],
+      "src": "/figures/ch24/fig-24-3.jpg",
+      "caption": "Hình 24.3: Biểu diễn hình học của linear programming.",
+      "sha256": "372211f3489ccf1315ea804d14abdee1814206a2ae50ce94107bd31be6ca3bd7",
+      "missing": false
+    },
+    "fig-24-4": {
+      "id": "fig-24-4",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "figCodes": [
+        "24.4"
+      ],
+      "src": "/figures/ch24/fig-24-4.jpg",
+      "caption": "Hình 24.4: Biểu diễn hình học của Quadratic Programming.",
+      "sha256": "25b814bb1e936cafe4a0ccfeee29b6ad4e1af033f4f15b05708c2d61d7d5ed51",
+      "missing": false
+    },
+    "fig-24-5": {
+      "id": "fig-24-5",
+      "chapter": "ch24",
+      "pageUrl": "/ch24/bai-toan-toi-uu-loi",
+      "figCodes": [
+        "24.5"
+      ],
+      "src": "/figures/ch24/fig-24-5.jpg",
+      "caption": "Hình 24.5: Ví dụ về khoảng cách giữa một điểm và một polyhedron.",
+      "sha256": "63aa4693d99e95fabb950ed6e5ac5d5acfd69709976073d4824abe5880e0bcc7",
+      "missing": false
+    },
+    "fig-25-1": {
+      "id": "fig-25-1",
+      "chapter": "ch25",
+      "pageUrl": "/ch25/duality",
+      "figCodes": [
+        "25.1"
+      ],
+      "src": "/figures/ch25/fig-25-1.jpg",
+      "caption": "Hình 25.1: Ví dụ về dual function. (a) Đường màu lam đậm thể hiện hàm mục tiêu. Đường nét đứt màu lục thể hiện hàm số ràng buộc. Các đường nét đứt màu đỏ thể hiện dual function ứng với các λ khác nhau. (b) Đường nét đứt thể hiện giá trị tối ưu của bài toán. Đường màu đỏ thể hiện dual function. Với mọi λ, giá trị của hàm dual function nhỏ hơn hoặc bằng giá trị tối ưu của bài toán gốc (source code cho hình vẽ này có thể được tìm thấy tại https://goo.gl/jZiRCp).",
+      "sha256": "36c2147592c48afb466e8a89a66e698d665ab970b0032cf7651661648b5840b7",
+      "missing": false
+    },
+    "fig-26-1": {
+      "id": "fig-26-1",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "figCodes": [
+        "26.1"
+      ],
+      "src": "/figures/ch26/fig-26-1.jpg",
+      "caption": "Hình 26.1: Hai lớp dữ liệu đỏ và xanh là linearly separable. Có vô số các đường thẳng có thể phân tách chính xác hai lớp dữ liệu này (Xem thêm Chương 13–Perceptron learning algorithm).",
+      "sha256": "91e2b4dd4708a0424359cb06fdae57991fc430cd9b888df6683d5af21b6a616f",
+      "missing": false
+    },
+    "fig-26-2": {
+      "id": "fig-26-2",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "figCodes": [
+        "26.2"
+      ],
+      "src": "/figures/ch26/fig-26-2.jpg",
+      "caption": "Hình 26.2: Ý tưởng của SVM. Margin của một lớp được định nghĩa là khoảng cách từ các điểm gần nhất của lớp đó tới mặt phân chia. Margin của hai lớp phải bằng nhau và lớn nhất có thể.",
+      "sha256": "df003d1af2d2f934da61090887537ae102cac65f09faeeb152c79f6633d86f3a",
+      "missing": false
+    },
+    "fig-26-3": {
+      "id": "fig-26-3",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "figCodes": [
+        "26.3"
+      ],
+      "src": "/figures/ch26/fig-26-3.jpg",
+      "caption": "Hình 26.3: Giả sử mặt phân chia có phương trình wTx + b = 0. Không mất tính tổng quát, bằng cách nhân các hệ số w và b với các hằng số phù hợp, ta có thể giả sử rằng điểm gần nhất của lớp màu xanh tới mặt này thoả mãn wTx + b = 1. Khi đó, điểm gần nhất của lớp đỏ thoả mãn wTx + b = −1.",
+      "sha256": "5c152c018d614ece7952b7d191c828e9d29e3cdc7fbfe2c4401c9c19c41f015b",
+      "missing": false
+    },
+    "fig-26-4": {
+      "id": "fig-26-4",
+      "chapter": "ch26",
+      "pageUrl": "/ch26/support-vector-machine",
+      "figCodes": [
+        "26.4"
+      ],
+      "src": "/figures/ch26/fig-26-4.jpg",
+      "caption": "Hình 26.4: Minh hoạ nghiệm tìm được bởi SVM. Tất cả các điểm nằm trong vùng có nền màu lam nhạt sẽ được phân vào cùng lớp với các điểm màu lam. Điều tương tự xảy ra với các điểm nằm trên nền màu đỏ nhạt.",
+      "sha256": "5a8393f83e4e42cd94a582de8f5caa2b457dc7691b31cd2c0a6815315c59c936",
+      "missing": false
+    },
+    "fig-27-1": {
+      "id": "fig-27-1",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "figCodes": [
+        "27.1",
+        "27.1A",
+        "27.1B"
+      ],
+      "src": "/figures/ch27/fig-27-1.jpg",
+      "caption": "Hình 27.1: Hai trường hợp khi support vector machine thuần làm việc không hiệu quả. (a) Hai lớp vẫn linearly separable nhưng một điểm thuộc class này quá gần class kia, điểm này có thể là nhiễu. (b) Dữ liệu hai lớp không linearly separable, mặc dù chúng đã gần linearly separable.",
+      "sha256": "ecc3ca4c01fff72cfabe1894d20a7eabe6d3665e01d4d0a0f661d135a2704fdd",
+      "missing": false
+    },
+    "fig-27-2": {
+      "id": "fig-27-2",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "figCodes": [
+        "27.2"
+      ],
+      "src": "/figures/ch27/fig-27-2.jpg",
+      "caption": "Hình 27.2: Giới thiệu các biến slack ξn. Với các điểm nằm ở khu vực an toàn, ξn = 0. Những điểm nằm trong vùng không an toàn, nhưng vẫn đúng phía so với đường ranh giới (đường nét đứt đậm), tương ứng với các 0 &lt; ξn &lt; 1, ví dụ x2. Những điểm nằm ngược phía với class của chúng so với đường boundary ứng với các ξn &gt; 1, ví dụ như x1 và x3.",
+      "sha256": "bbfa39783c16e0d6ed76e389ddbbeea8ceca1d5a238990713af0da2dd9102b11",
+      "missing": false
+    },
+    "fig-27-3": {
+      "id": "fig-27-3",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "figCodes": [
+        "27.3"
+      ],
+      "src": "/figures/ch27/fig-27-3.jpg",
+      "caption": "Hình 27.3: Hinge loss (màu xanh) và zero-one loss (màu đen). Với zero-one loss, những điểm nằm xa margin (hoành độ bằng 1) và boundary (hoành độ bằng 0) được đối xử như nhau. Trong khi đó, với hinge loss, những điểm ở xa về phía trái gây ra mất mát nhiều hơn.",
+      "sha256": "91fd6eb44ef313a1f430823200fc1753ec8f7de8fc49746bd3b442ce33f086ea",
+      "missing": false
+    },
+    "fig-27-4": {
+      "id": "fig-27-4",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "figCodes": [
+        "27.4"
+      ],
+      "src": "/figures/ch27/fig-27-4.jpg",
+      "caption": "Hình 27.4: Các đường phân chia tìm được bởi ba cách khác nhau: a) Thư viện sklearn, b) Giải bài toán đối ngẫu bằng CVXOPT, c) Hàm hinge loss. Các kết quả tìm được gần như giống nhau.",
+      "sha256": "39dff11eea1420c2711eac0762ad9df2532dddfba45da9f007c6f32baed5b33f",
+      "missing": false
+    },
+    "fig-27-5": {
+      "id": "fig-27-5",
+      "chapter": "ch27",
+      "pageUrl": "/ch27/soft-margin-svm",
+      "figCodes": [
+        "27.5"
+      ],
+      "src": "/figures/ch27/fig-27-5.jpg",
+      "caption": "Hình 27.5: Ảnh hưởng của C lên nghiệm của soft-margin SVM. C càng lớn, biên càng nhỏ, và ngược lại.",
+      "sha256": "ed50aed5ad5e8f10426d100060129c31337903aa5302e47dee3eda20dc3093b2",
+      "missing": false
+    },
+    "fig-28-1": {
+      "id": "fig-28-1",
+      "chapter": "ch28",
+      "pageUrl": "/ch28/kernel-svm",
+      "figCodes": [
+        "28.1"
+      ],
+      "src": "/figures/ch28/fig-28-1.jpg",
+      "caption": "Hình 28.1: Ví dụ về Kernel SVM. (a) Dữ liệu của hai lớp là không phân biệt tuyến tính trong không gian hai chiều. (b) Nếu coi thêm chiều thứ ba là một hàm số của hai chiều còn lại z = x2 + y2, các điểm dữ liệu sẽ được phân bố trên một mặt parabolic và đã hai lớp trở nên linearly separable. Mặt phẳng màu vàng là mặt phân chia, có thể tìm được bởi một hard/soft-margin SVM. (c) Giao điểm của mặt phẳng tìm được và mặt parabolic là một đường ellipse, khi chiếu toàn bộ dữ liệu cũng như đường ellipse này xuống không gian hai chiều ban đầu, ta đã tìm được đường phân chia hai lớp.",
+      "sha256": "1081dd61e8c5d16b37bfafd4ae05c195a7a9fc09cfe2ff3433b56c7ada940d64",
+      "missing": false
+    },
+    "fig-28-2": {
+      "id": "fig-28-2",
+      "chapter": "ch28",
+      "pageUrl": "/ch28/kernel-svm",
+      "figCodes": [
+        "28.2"
+      ],
+      "src": "/figures/ch28/fig-28-2.jpg",
+      "caption": "Hình 28.2: Sử dụng kernel SVM để giải quyết bài toán XOR. (a) sigmoid kernel. (b) polynomial kernel. (c) RBF kernel. Các đường nét liền là các đường phân lớp, ứng với giá trị của biểu thức (28.6) bằng 0. Các đường nét đứt là các đường đồng mức ứng với giá trị của biểu thức (28.6) bằng ±0.5. Trong ba phương pháp, RBF cho kết quả tốt nhất vì chúng cho kết quả đối xứng, hợp lý với dữ liệu bài toán.",
+      "sha256": "c404a8cfb0e12b5a36c424166deee787c87d5ae715e95467b6928d8a4bea9ba7",
+      "missing": false
+    },
+    "fig-28-3": {
+      "id": "fig-28-3",
+      "chapter": "ch28",
+      "pageUrl": "/ch28/kernel-svm",
+      "figCodes": [
+        "28.3"
+      ],
+      "src": "/figures/ch28/fig-28-3.jpg",
+      "caption": "Hình 28.3: Sử dụng kernel SVM để giải quyết bài toán với dữ liệu gần phân biệt tuyến tính. a) sigmoid kernel. b) polynomial kernel. c) RBF kernel. Các đường nét liền là các đường phân lớp, ứng với giá trị của biểu thức (28.6) bằng 0. Các đường nét đứt là các đường đồng mức ứng với giá trị của biểu thức (28.6) bằng ±0.5. Với bài toán này, polynomial kernel cho kết quả tốt hơn.",
+      "sha256": "4b5016b23d2ec6e7928e8361cc8a4a38fdef034801e74ae7e51ec3557dae71cb",
+      "missing": false
+    },
+    "fig-29-1": {
+      "id": "fig-29-1",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.1"
+      ],
+      "src": "/figures/ch29/fig-29-1.jpg",
+      "caption": "Hình 29.1: Ví dụ về các bức ảnh trong 10 lớp của bộ dữ liệu CIFAR10.",
+      "sha256": "c76e5c4117ca2523a8a0c7ec5eb23ab346b4f3ab366a29190ed9fea2e5260004",
+      "missing": false
+    },
+    "fig-29-2": {
+      "id": "fig-29-2",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.2"
+      ],
+      "src": "/figures/ch29/fig-29-2.jpg",
+      "caption": "Hình 29.2: Bias trick.",
+      "sha256": "3b222127b1897a218129249c3663b08cb74a33958de69429c37648fd27035b0a",
+      "missing": false
+    },
+    "fig-29-3": {
+      "id": "fig-29-3",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.3"
+      ],
+      "src": "/figures/ch29/fig-29-3.jpg",
+      "caption": "Hình 29.3: Ví dụ về cách tính score vector. Khi test, nhãn của dữ liệu được xác định dựa trên class có score cao nhất.",
+      "sha256": "ecbe4e7af259ddc6c02e657753ca8d1c50ecc18576b5d06b5aeb5d0d0adc1ff7",
+      "missing": false
+    },
+    "fig-29-4": {
+      "id": "fig-29-4",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.4"
+      ],
+      "src": "/figures/ch29/fig-29-4.jpg",
+      "caption": "Hình 29.4: Mô tả hinge loss trong multi-class SVM. Multi-class SVM ép score của correct class, được minh hoạ bởi điểm màu lam, cao hơn các score khác, minh hoạ bởi các điểm màu lục, một khoảng cách an toàn Δ là đoạn màu đỏ. Những score khác nằm trong vùng an toàn (phía trái của điểm × màu đỏ) sẽ không gây ra mất mát gì, những scores nằm trong hoặc bên phải vùng màu đỏ đã vi phạm quy tắc và cần được xử phạt.",
+      "sha256": "d63ee3f434eaa02dcc518a2f389e6de825aa8463a37f3c0a49c588a49ba9a85e",
+      "missing": false
+    },
+    "fig-29-5": {
+      "id": "fig-29-5",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.5"
+      ],
+      "src": "/figures/ch29/fig-29-5.jpg",
+      "caption": "Hình 29.5: Mô phỏng cách tính giá trị và đạo hàm của hàm mất mát trong multi-class SVM.",
+      "sha256": "c46c3f7726a00635c26f0b87a3d8a1170b41743ba9e739863b690f32852a70eb",
+      "missing": false
+    },
+    "fig-29-6": {
+      "id": "fig-29-6",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.6"
+      ],
+      "src": "/figures/ch29/fig-29-6.jpg",
+      "caption": "Hình 29.6: Lịch sử loss qua các vòng lặp. Ta thấy rằng loss có xu hướng giảm và hội tụ khá nhanh.",
+      "sha256": "84da405e2c2689f12b8da0ae1a8d03309f9aef3f1da8e62bcac8473cf4e675b5",
+      "missing": false
+    },
+    "fig-29-7": {
+      "id": "fig-29-7",
+      "chapter": "ch29",
+      "pageUrl": "/ch29/multi-class-svm",
+      "figCodes": [
+        "29.7"
+      ],
+      "src": "/figures/ch29/fig-29-7.jpg",
+      "caption": "Hình 29.7: Minh họa hệ số tìm được dưới dạng các bức ảnh.",
+      "sha256": "7ab7431a4859c9ec4dfcc28e7142d00fc6c6fade4442dc41edf8db381612c7bc",
+      "missing": false
+    }
+  }
+}

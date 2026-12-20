@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
+import { createCanvas } from '@napi-rs/canvas';
+
+const rootDir = path.resolve(import.meta.dirname, '..');
+const data = new Uint8Array(fs.readFileSync(path.join(rootDir, 'basic machine learning.pdf')));
+const pdf = await getDocument({ data, useSystemFonts: true }).promise;
+const page = await pdf.getPage(259);
+const vp = page.getViewport({ scale: 2.5 });
+const [x0, y0, x1, y1] = [0.10, 0.395, 0.90, 0.585];
+const c = createCanvas(Math.ceil(vp.width * (x1 - x0)), Math.ceil(vp.height * (y1 - y0)));
+const ctx = c.getContext('2d');
+ctx.fillStyle = '#ffffff';
+ctx.fillRect(0, 0, c.width, c.height);
+ctx.translate(-vp.width * x0, -vp.height * y0);
+await page.render({ canvasContext: ctx, viewport: vp }).promise;
+fs.writeFileSync(path.join(rootDir, '_work/ch20-det/p259-box.png'), c.toBuffer('image/png'));
+console.log('box', c.width + 'x' + c.height);
+await pdf.destroy();

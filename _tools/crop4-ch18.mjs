@@ -1,0 +1,10 @@
+import { createCanvas, loadImage } from '@napi-rs/canvas';
+import { readFileSync, writeFileSync } from 'node:fs';
+const img = await loadImage(readFileSync('_work/pages-ch18/p245.png'));
+const c = createCanvas(1400, 560);
+const x = c.getContext('2d');
+x.fillStyle = '#fff'; x.fillRect(0, 0, 1400, 560);
+x.imageSmoothingEnabled = false;
+x.drawImage(img, 90, 95, 1000, 360, 0, 10, 1300, 468);
+writeFileSync('_work/ch18-init.png', await c.encode('png'));
+console.log('ok');

@@ -1,0 +1,20 @@
+{
+  "name": "ml-co-ban-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev .",
+    "build": "vitepress build .",
+    "preview": "vitepress preview .",
+    "sync-figs": "node ../_tools/sync-figs.mjs",
+    "check-site": "node ../_tools/check-site.mjs",
+    "check": "node ../_tools/sync-figs.mjs && vitepress build . && node ../_tools/check-site.mjs"
+  },
+  "dependencies": {
+    "katex": "^0.16.11",
+    "markdown-it-footnote": "^4.1.0"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}
