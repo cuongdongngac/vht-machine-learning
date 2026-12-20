@@ -8,10 +8,20 @@
 
 - **Nền tảng**: VitePress (tĩnh, chạy 100% offline qua `npm run dev` hoặc `npm run preview`, sẵn sàng deploy Vercel, tìm kiếm cục bộ `search: { provider: 'local' }`).
 - **Giao diện 1 cột trải rộng thoáng mắt**: Không cần chia 2 cột hay chuyển ngôn ngữ — tập trung vào trải nghiệm đọc rõ ràng, dễ chịu cho chữ, bảng biểu, hình vẽ và công thức (`--vp-layout-max-width: 1440px`, `.content-container` rộng `880px–1040px`).
-- **Ghim cố định thanh điều hướng trên cả Web lẫn App/Mobile (`< 960px`)**:
-  - Ghi đè CSS mặc định của VitePress để `.VPNav` luôn là `position: fixed; top: 0` trên mọi kích thước màn hình (kèm `padding-top: env(safe-area-inset-top, 0px)` cho tai thỏ khi cài PWA/App trên điện thoại/iPad).
-  - Đẩy `.VPContent`, `.VPLocalNav`, `.VPNavScreen`, `.VPSidebar` xuống đúng `calc(var(--vp-nav-height) + env(safe-area-inset-top, 0px))` để `.VPLocalNav` dính (`sticky`) ngay dưới `.VPNav`, không bị trôi mất thanh điều hướng hay đè lên nội dung khi cài App.
-  - Tăng `scroll-margin-top` cho `figure[id]` và tiêu đề `h1/h2/h3[id]` để bấm nhảy neo không bị thanh điều hướng che khuất.
+- **Ghim cố định toàn bộ thanh điều hướng trên cả Web lẫn App/Mobile (`< 960px`) — không bao giờ trôi khi kéo trang**:
+  - **Bắt buộc `position: fixed !important` cho tất cả các tầng điều hướng trên Mobile/App** (không dùng `position: sticky` cho `.VPLocalNav`, và **tuyệt đối không** đặt `ChapterNav` mobile trong `#doc-before` vì sẽ bị trôi theo bài viết khi cuộn trên App):
+    1. **Thanh trên cùng (`.VPNav`)**: `position: fixed !important; top: 0; left: 0; right: 0; width: 100%; z-index: 50;` kèm `padding-top: env(safe-area-inset-top, 0px)` (phủ kín tai thỏ / Dynamic Island khi cài PWA/App) và `pointer-events: auto` cho `.VPNavBar`; trên `< 960px` thu gọn `--vp-nav-height: 56px`.
+    2. **Thanh chọn chương ngang (`ChapterNav` mobile)**: đặt ở slot `#layout-top` trong `Layout.vue` (ngoài `.VPContent`), trên `< 960px` ghim `position: fixed; top: var(--book-nav-offset); height: var(--book-chapter-nav-height, 44px); z-index: 46;` với nền đặc `var(--vp-c-bg)` và viền dưới. Khi tự căn giữa pill chương đang mở, dùng `scroller.scrollTo({ left, behavior: 'smooth' })` thay vì `el.scrollIntoView(...)` để không giật cuộn dọc của trang.
+    3. **Thanh mục lục cục bộ (`.VPLocalNav`)**: trên `< 960px` ghim `position: fixed !important; top: calc(var(--book-nav-offset) + var(--book-chapter-nav-height)); height: var(--book-local-nav-height, 40px); z-index: 44;`; ẩn `.VPLocalNav.empty:not(.has-sidebar)` trên các trang không có sidebar (như trang chủ).
+  - **Đẩy nội dung & phân tầng `z-index` chính xác**:
+    - Đẩy `.VPContent` xuống `calc(var(--book-nav-offset) + var(--book-chapter-nav-height))` và `.VPContent.has-sidebar` xuống `calc(var(--book-nav-offset) + var(--book-chapter-nav-height) + var(--book-local-nav-height))` trên `< 960px`; trên Desktop (`>= 960px`) giữ `padding-top: var(--book-nav-offset)`.
+    - Phân tầng mở drawer/menu: `.VPBackdrop` (`z-index: 55`), `.VPSidebar` và `.VPNavScreen` (`top: var(--book-nav-offset); z-index: 60`).
+    - Tăng `scroll-margin-top` cho `figure[id]` và `h1/h2/h3/h4[id]` bằng tổng chiều cao các thanh cố định + `16px` để bấm nhảy neo không bị thanh điều hướng che khuất.
+  - **Chống trôi / lệch thanh điều hướng riêng cho PWA App (iOS & Android `display: standalone`)**:
+    - Đặt `html, body { overflow-x: clip; overscroll-behavior-y: none; }` (chặn kéo đàn hồi rubber-band kéo tụt thanh `fixed` mà không dùng `overflow-x: hidden`).
+    - Khóa lớp GPU (`transform: translate3d(0, 0, 0); backface-visibility: hidden;`) cho cả `.VPNav`, `.chapter-nav--mobile` và `.VPLocalNav`.
+    - **Cấm tràn ngang viewport (`scrollWidth <= innerWidth`) trên Mobile/App (`< 960px`)**: mọi bảng `.vp-doc table` trên `< 960px` phải dùng `display: block; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;` (chỉ đặt `display: table` trên `>= 960px`) và `.katex-display` luôn có `max-width: 100%; overflow-x: auto;` — tránh mobile browser tự zoom-out viewport làm lệch/trôi thanh `fixed`.
+    - Tăng phiên bản `CACHE_NAME` trong `public/sw.js` mỗi khi cập nhật CSS/layout điều hướng để App đã cài tự báo tải lại bản mới.
 - **Nút cài đặt App 1 chạm (`⬇ Cài app` · PWA + `PwaInstall.vue`)**:
   - Đầy đủ `public/manifest.webmanifest` (`display: "standalone"`), bộ icon PNG/SVG (`icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `icon-32.png`, `icon.svg`), trang ngoại tuyến `public/offline.html`, Service Worker (`public/sw.js` precache + cache-first cho ảnh/JS/CSS/font, network-first cho trang, bỏ qua request dev/HMR của Vite) và thẻ `<head>` PWA trong `.vitepress/config.mts`.
   - Bắt sớm sự kiện `beforeinstallprompt` ngay trong `enhanceApp` (`pwaInstall.ts`) và đăng ký `/sw.js` ở mọi môi trường để không bao giờ lỡ lời mời cài đặt.
@@ -20,7 +30,7 @@
     - **iOS Safari:** Mở bottom sheet hướng dẫn 3 bước rõ ràng (*Chia sẻ → Thêm vào MH chính → Thêm*).
     - **Tự báo cập nhật:** Hiện thanh nổi `"Đã có bản sách mới · Tải lại"` khi Service Worker có phiên bản mới.
 - **Bố cục "mạch nào ra mạch đấy"**:
-  - **Thanh ngang chọn chương (`ChapterNav.vue`)**: Dải pill liệt kê các chương lớn trên Navbar, cuộn ngang mượt kèm 2 nút mũi tên tròn `‹` / `›` tự động bật/mờ khi danh sách dài hơn màn hình; màn hình nhỏ (`< 960px`) tự chuyển dải trượt xuống ngay đầu bài đọc (`doc-before`) để không ăn bớt chiều cao đọc trên điện thoại.
+  - **Thanh ngang chọn chương (`ChapterNav.vue`)**: Dải pill liệt kê các chương lớn trên Navbar (`#nav-bar-content-before`), cuộn ngang mượt kèm 2 nút mũi tên tròn `‹` / `›` tự động bật/mờ khi danh sách dài hơn màn hình; trên màn hình nhỏ / App (`< 960px`) render ở `#layout-top` và **ghim cố định (`position: fixed`) ngay dưới `.VPNav`** để luôn chọn chương được mọi lúc khi kéo trang.
   - **Sidebar trái**: Khai báo `sidebar` theo từng đường dẫn chương (`'/ch01/': [...]`, `'/ch02/': [...]`) để **chỉ hiển thị các tiểu mục của chương đang học**, kèm nút mũi tên ẩn/hiện `SidebarToggle.vue` trên Desktop (nhớ trạng thái qua `localStorage`).
   - **Mục lục phải (`outline: [2, 3]`)** + nút **Mục trước / Mục tiếp theo** giữ nguyên của `layout: doc`.
 - **Tổ chức thư mục chuẩn**:
@@ -37,7 +47,7 @@
 
 | Component / Module | Vai trò & Quy chuẩn |
 |---|---|
-| `ChapterNav.vue` | Dải chọn chương ngang có mũi tên `‹` `›`, tự cuộn chương hiện tại vào tầm nhìn, đánh dấu chương chưa hoàn thiện bằng nét đứt mờ. |
+| `ChapterNav.vue` | Dải chọn chương ngang có mũi tên `‹` `›`, tự cuộn ngang (`scrollTo`) chương hiện tại vào tầm nhìn không ảnh hưởng cuộn dọc, ghim cố định (`position: fixed` qua `#layout-top`) ngay dưới Navbar trên Mobile/App (`< 960px`), đánh dấu chương chưa hoàn thiện bằng nét đứt mờ. |
 | `SidebarToggle.vue` | Nút mũi tên `‹` / `›` ẩn/hiện sidebar trái trên Desktop để đọc rộng hơn, nhớ trạng thái qua `localStorage`. |
 | `pwaInstall.ts` + `PwaInstall.vue` | Bắt sớm `beforeinstallprompt`, hiển thị nút nổi **`⬇ Cài app`** ở góc dưới trái kèm nút ẩn 7 ngày; bấm cài trực tiếp 1 chạm trên Android/Chrome/Edge, mở hướng dẫn 3 bước trên iOS Safari, và thông báo tải lại khi có bản mới. |
 | `FigRef.vue` | Nút bấm inline trên tham chiếu hình (`<FigRef figs="2.14">Hình 2.14</FigRef>`), mở **Lightbox Modal** (`Teleport to="body"`) phóng to hình vẽ ngay giữa màn hình kèm chú thích và link nhảy tới vị trí hình gốc trong bài. |

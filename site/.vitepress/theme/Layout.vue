@@ -1,11 +1,11 @@
 <template>
   <Layout>
-    <template #nav-bar-content-before>
-      <ChapterNav placement="desktop" />
+    <template #layout-top>
+      <ChapterNav placement="mobile" />
     </template>
 
-    <template #doc-before>
-      <ChapterNav placement="mobile" />
+    <template #nav-bar-content-before>
+      <ChapterNav placement="desktop" />
     </template>
 
     <template #layout-bottom>

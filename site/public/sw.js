@@ -5,7 +5,7 @@
  * - Network-first for HTML / page navigations with fallback to cache & /offline.html.
  * Bump CACHE_NAME when releasing breaking asset changes.
  */
-const CACHE_NAME = 'ml-co-ban-v2';
+const CACHE_NAME = 'ml-co-ban-v3';
 const OFFLINE_URL = '/offline.html';
 const PRECACHE = [
   '/',

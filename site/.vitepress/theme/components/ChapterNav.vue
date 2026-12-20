@@ -113,8 +113,14 @@ function scrollActiveIntoView() {
   const active = chapters.find((ch) => isActive(ch));
   if (!active) return;
   const el = itemRefs.get(active.id);
-  if (el && scrollerRef.value) {
-    el.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  const scroller = scrollerRef.value;
+  if (el && scroller) {
+    // Scroll only the horizontal strip (never hijack vertical window scroll).
+    const targetLeft = el.offsetLeft - scroller.clientWidth / 2 + el.clientWidth / 2;
+    scroller.scrollTo({
+      left: Math.max(0, targetLeft),
+      behavior: 'smooth',
+    });
   }
 }
 
@@ -159,11 +165,6 @@ watch(
 
 .chapter-nav--mobile {
   display: none;
-  margin: 0 0 18px;
-  padding: 8px 10px;
-  border-radius: 10px;
-  background: var(--vp-c-bg-soft);
-  border: 1px solid var(--vp-c-divider);
 }
 
 .chapter-strip {
@@ -171,8 +172,11 @@ watch(
   align-items: center;
   gap: 6px;
   overflow-x: auto;
+  overflow-y: hidden;
   scrollbar-width: none;
   scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
   min-width: 0;
   flex: 1;
   padding: 2px 0;
@@ -262,6 +266,23 @@ watch(
 
   .chapter-nav--mobile {
     display: flex;
+    position: fixed;
+    top: var(--book-nav-offset);
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: var(--book-chapter-nav-height, 44px);
+    z-index: 46;
+    margin: 0;
+    padding: 0 10px;
+    border-radius: 0;
+    border: none;
+    border-bottom: 1px solid var(--vp-c-divider);
+    background: var(--vp-c-bg);
+    transform: translate3d(0, 0, 0);
+    -webkit-transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
   }
 }
 </style>

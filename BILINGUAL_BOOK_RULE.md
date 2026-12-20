@@ -8,8 +8,12 @@
 
 - **Nền tảng**: VitePress (tĩnh, chạy 100% offline qua `npm run dev` hoặc `npm run preview`, tìm kiếm cục bộ `search: { provider: 'local' }`).
 - **Chỉ 1 giao diện Song ngữ đối chiếu 2 cột** (nguyên văn tiếng Anh bên trái, bản dịch chuyên ngành tiếng Việt bên phải, ngang hàng từng đoạn) — **không** tạo thêm tab/locale đơn ngữ thừa.
-- **Bố cục "mạch nào ra mạch đấy"**:
-  - **Thanh ngang trên cùng (`ChapterNav.vue`)**: Dải pill liệt kê các chương lớn, cuộn ngang mượt kèm 2 nút mũi tên tròn `‹` / `›` tự động bật/mờ khi danh sách dài hơn màn hình (tránh tràn dòng kể cả khi có 10–20 chương). Màn hình nhỏ (`< 960px`) tự chuyển dải trượt xuống ngay đầu bài đọc.
+- **Bố cục "mạch nào ra mạch đấy" & ghim cố định toàn bộ thanh điều hướng trên cả Web lẫn App/Mobile (`< 960px`)**:
+  - **Thanh ngang chọn chương (`ChapterNav.vue`)**: Dải pill liệt kê các chương lớn trên Navbar (`#nav-bar-content-before`), cuộn ngang mượt kèm 2 nút mũi tên tròn `‹` / `›` tự động bật/mờ khi danh sách dài hơn màn hình (tránh tràn dòng kể cả khi có 10–20 chương). Trên màn hình nhỏ / App (`< 960px`), render ở slot `#layout-top` và **ghim cố định (`position: fixed`) ngay dưới `.VPNav`** (không đặt trong `#doc-before`), tự căn giữa pill bằng `scroller.scrollTo({ left })` thay vì `scrollIntoView` để không trôi và không giật cuộn dọc.
+  - **Ghim cố định tuyệt đối khi chạy App/PWA (`< 960px`)**:
+    - Dùng `position: fixed !important` + khóa lớp GPU (`transform: translate3d(0, 0, 0); backface-visibility: hidden;`) cho cả 3 tầng: `.VPNav` (`top: 0`, kèm `padding-top: env(safe-area-inset-top, 0px)` cho tai thỏ/Dynamic Island, `z-index: 50`), `.chapter-nav--mobile` (`top: var(--book-nav-offset)`, `z-index: 46`) và `.VPLocalNav` (`top: calc(var(--book-nav-offset) + var(--book-chapter-nav-height))`, `z-index: 44`, không dùng `position: sticky`, ẩn `.VPLocalNav.empty:not(.has-sidebar)` ở trang không có sidebar).
+    - Đặt `html, body { overflow-x: clip; overscroll-behavior-y: none; }` để chặn rubber-band kéo tụt thanh điều hướng khi chạy PWA `standalone`; đẩy `.VPContent` / `.VPContent.has-sidebar` và `scroll-margin-top` xuống đúng tổng chiều cao các thanh cố định.
+    - Chống tràn ngang viewport (`scrollWidth <= innerWidth`) trên `< 960px`: `.vp-doc table` phải để `display: block; max-width: 100%; overflow-x: auto;` trên Mobile/App (chỉ để `display: table` trên `>= 960px`) và `.katex-display` có `max-width: 100%; overflow-x: auto;`. Tăng `CACHE_NAME` trong `sw.js` mỗi khi cập nhật CSS/layout điều hướng.
   - **Sidebar trái**: Khai báo `sidebar` theo từng đường dẫn chương (`'/ch01/': [...]`, `'/ch02/': [...]`) để **chỉ hiển thị các tiểu mục của chương đang học**, luôn ngắn gọn, dễ tập trung.
   - **Mục lục phải (`outline: [2, 3]`)** + nút **Mục trước / Mục tiếp theo** giữ nguyên của `layout: doc`, mở rộng chiều rộng cột nội dung (`--vp-layout-max-width: 1560px`, `.content-container` rộng `1020px–1180px`) đủ thoáng cho 2 cột song ngữ.
 - **Tổ chức thư mục chuẩn**:
@@ -26,7 +30,7 @@
 
 | Component | Vai trò & Quy chuẩn |
 |---|---|
-| `ChapterNav.vue` | Dải chọn chương ngang có mũi tên `‹` `›`, tự cuộn chương hiện tại vào tầm nhìn, đánh dấu chương chưa dịch bằng nét đứt mờ. |
+| `ChapterNav.vue` | Dải chọn chương ngang có mũi tên `‹` `›`, tự cuộn ngang (`scrollTo`) chương hiện tại vào tầm nhìn, ghim cố định (`position: fixed` qua `#layout-top`) ngay dưới Navbar trên Mobile/App (`< 960px`), đánh dấu chương chưa dịch bằng nét đứt mờ. |
 | `Parallel.vue` | Khối 2 cột Anh (`#en`) – Việt (`#vi`) ngang hàng; mobile (`≤ 820px`) tự xếp chồng với viền màu phân biệt EN / VI. |
 | `FigRef.vue` | Nút bấm inline trên tham chiếu hình (`<FigRef figs="2.14">Fig. 2.14</FigRef>`), tự nhận biết đang bấm từ cột **EN** (mở ảnh gốc `figs/`) hay cột **VI** (mở bản `figs-vi/`), mở **Lightbox Modal** (`Teleport to="body"`) căn giữa màn hình kèm nút lật nhanh `EN \| VI`, nhãn trạng thái và link nhảy tới hình gốc. |
 | `FigLangControl.vue` | Nút gạt mặc định `Ảnh: EN \| VI` trên thanh điều hướng + thanh chuyển đổi `EN \| VI` tự động gắn lên từng `<figure>` trong bài đọc (không cần sửa Markdown). |
